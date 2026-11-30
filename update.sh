@@ -223,6 +223,34 @@ check_url() {
         --max-time "$TIMEOUT" --location --max-redirs 5 "$1" 2>/dev/null; true
 }
 
+# Converts internationalized (non-ASCII) domains to punycode, because Pi-hole
+# only accepts ASCII. Uses idn2, falls back to python3; without either, such
+# domains are dropped with a warning.
+to_punycode() {
+    if command -v idn2 >/dev/null 2>&1; then
+        idn2 -- "$1" 2>/dev/null || true
+    else
+        python3 -c 'import sys; print(sys.argv[1].encode("idna").decode())' "$1" 2>/dev/null || true
+    fi
+}
+
+normalize_idn() {
+    local tmp
+    tmp=$(mktemp)
+    cat > "$tmp"
+    LC_ALL=C grep -v '[^ -~]' "$tmp" || true
+    if LC_ALL=C grep -q '[^ -~]' "$tmp"; then
+        if command -v idn2 >/dev/null 2>&1 || command -v python3 >/dev/null 2>&1; then
+            LC_ALL=C grep '[^ -~]' "$tmp" | while IFS= read -r d; do
+                to_punycode "$d"
+            done
+        else
+            warn "neither idn2 nor python3 found — skipping $(LC_ALL=C grep -c '[^ -~]' "$tmp") non-ASCII domain(s)" >&2
+        fi
+    fi
+    rm -f "$tmp"
+}
+
 # Parses both hosts-format (0.0.0.0/127.0.0.1 prefix) and plain domain lists.
 # Strips comments, validates domain format, lowercases everything.
 extract_domains() {
@@ -234,8 +262,9 @@ extract_domains() {
         }
         /^[a-zA-Z0-9]/ { print $1 }
     ' | \
+    normalize_idn | \
     grep -Ev '^[0-9.]+$' | \
-    grep -E '^[a-zA-Z0-9]([a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(\.[a-zA-Z0-9]([a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)+$' | \
+    LC_ALL=C grep -E '^[a-zA-Z0-9]([a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(\.[a-zA-Z0-9]([a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)+$' | \
     tr '[:upper:]' '[:lower:]' || true
 }
 
