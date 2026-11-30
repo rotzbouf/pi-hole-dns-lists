@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Bash syntax check
+        run: bash -n update.sh
+      - name: ShellCheck
+        run: shellcheck --severity=error update.sh
+      - name: Source lists contain only URLs or comments
+        run: |
+          bad=$(grep -nvE '^\s*(#.*)?$|^https?://\S+$' *.list || true)
+          if [ -n "$bad" ]; then echo "$bad"; exit 1; fi
