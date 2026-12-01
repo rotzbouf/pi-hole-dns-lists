@@ -1,0 +1,74 @@
+name: Update lists
+
+# Baut die .txt-Listen täglich neu aus den Quellen in den .list-Dateien
+# und committet sie direkt auf master, wenn sich etwas geändert hat.
+# Schutz: Schrumpft eine Liste um mehr als MAX_SHRINK_PERCENT (z. B. weil eine
+# große Quelle gerade nicht erreichbar ist), wird nichts committet und der Lauf
+# schlägt fehl. Am nächsten Tag wird automatisch neu versucht.
+
+on:
+  schedule:
+    - cron: "17 4 * * *"   # täglich ca. 05:17 MEZ / 06:17 MESZ
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-lists
+  cancel-in-progress: false
+
+env:
+  MAX_SHRINK_PERCENT: 30
+  MAX_FILE_MB: 95          # GitHub lehnt Dateien ab 100 MB ab
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Install idn2
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq idn2
+
+      - name: Remember current domain counts
+        run: |
+          mkdir -p "$RUNNER_TEMP/old"
+          for f in *.txt; do wc -l < "$f" > "$RUNNER_TEMP/old/$f.count"; done
+
+      - name: Rebuild lists
+        run: ./update.sh --generate
+
+      - name: Sanity check
+        run: |
+          fail=0
+          for f in *.txt; do
+            old=$(cat "$RUNNER_TEMP/old/$f.count" 2>/dev/null || echo 0)
+            new=$(wc -l < "$f")
+            mb=$(( $(stat -c %s "$f") / 1024 / 1024 ))
+            echo "$f: $old -> $new Domains, ${mb} MB"
+            if [ "$old" -gt 0 ] && [ $(( new * 100 )) -lt $(( old * (100 - MAX_SHRINK_PERCENT) )) ]; then
+              echo "::error file=$f::$f ist von $old auf $new Domains geschrumpft (mehr als ${MAX_SHRINK_PERCENT} %). Kein Commit."
+              fail=1
+            fi
+            if [ "$mb" -ge "$MAX_FILE_MB" ]; then
+              echo "::error file=$f::$f ist ${mb} MB groß, GitHub erlaubt max. 100 MB pro Datei. Kein Commit."
+              fail=1
+            elif [ "$mb" -ge 50 ]; then
+              echo "::warning file=$f::$f ist ${mb} MB groß (GitHub-Limit: 100 MB pro Datei)."
+            fi
+          done
+          exit $fail
+
+      - name: Commit and push
+        run: |
+          if git diff --quiet -- '*.txt'; then
+            echo "Keine Änderungen."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- '*.txt'
+          git commit -q -m "chore(lists): automatic update $(date -u +%Y-%m-%d)"
+          git push
