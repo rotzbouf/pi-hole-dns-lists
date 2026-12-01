@@ -2,10 +2,10 @@
 http://sysctl.org/cameleon/hosts
 http://winhelp2002.mvps.org/hosts.txt
 https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
-https://raw.githubusercontent.com/hagezi/dns-blocklists/main/hosts/multi.txt
+https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/multi.txt
 https://big.oisd.nl/
 https://o0.pages.dev/Lite/hosts.txt
-https://raw.githubusercontent.com/hagezi/dns-blocklists/main/hosts/pro.txt
+https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/pro.txt
 https://raw.githubusercontent.com/jerryn70/GoodbyeAds/master/Hosts/GoodbyeAds.txt
 https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext
 https://raw.githubusercontent.com/StevenBlack/hosts/master/data/KADhosts/hosts

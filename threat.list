@@ -2,7 +2,7 @@
 http://www.networksec.org/grabbho/block.txt
 https://joewein.net/dl/bl/dom-bl-base.txt
 https://urlhaus.abuse.ch/downloads/hostfile/
-https://raw.githubusercontent.com/hagezi/dns-blocklists/main/hosts/tif.txt
+https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/tif.txt
 https://raw.githubusercontent.com/mitchellkrogza/Phishing.Database/master/phishing-domains-ACTIVE.txt
 https://raw.githubusercontent.com/blocklistproject/Lists/master/scam.txt
 https://raw.githubusercontent.com/Spam404/lists/master/main-blacklist.txt

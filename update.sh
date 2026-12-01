@@ -77,7 +77,7 @@ RECOMMENDED_NAMES=(
 RECOMMENDED_URLS=(
     # Threat
     "https://urlhaus.abuse.ch/downloads/hostfile/"
-    "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/hosts/tif.txt"
+    "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/tif.txt"
     "https://threatfox.abuse.ch/downloads/hostfile/"
     "https://raw.githubusercontent.com/mitchellkrogza/Phishing.Database/master/phishing-domains-ACTIVE.txt"
     "https://raw.githubusercontent.com/Spam404/lists/master/main-blacklist.txt"
@@ -90,12 +90,12 @@ RECOMMENDED_URLS=(
     "https://raw.githubusercontent.com/blocklistproject/Lists/master/fraud.txt"
     "https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/malware"
     "https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/phishing"
-    "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/hosts/fake.txt"
+    "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake-onlydomains.txt"
     "https://hole.cert.pl/domains/domains.txt"
     # Ads
-    "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/hosts/multi.txt"
-    "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/hosts/pro.txt"
-    "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/hosts/popupads.txt"
+    "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/multi.txt"
+    "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/pro.txt"
+    "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/popupads-onlydomains.txt"
     "https://big.oisd.nl/"
     "https://raw.githubusercontent.com/jerryn70/GoodbyeAds/master/Hosts/GoodbyeAds.txt"
     "https://o0.pages.dev/Lite/hosts.txt"
@@ -108,11 +108,11 @@ RECOMMENDED_URLS=(
     "https://raw.githubusercontent.com/blocklistproject/Lists/master/tracking.txt"
     # Telemetry
     "https://raw.githubusercontent.com/crazy-max/WindowsSpyBlocker/master/data/hosts/spy.txt"
-    "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/hosts/native.apple.txt"
-    "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/hosts/native.samsung.txt"
-    "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/hosts/native.tiktok.txt"
-    "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/hosts/native.xiaomi.txt"
-    "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/hosts/native.amazon.txt"
+    "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/native.apple.txt"
+    "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/native.samsung.txt"
+    "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/native.tiktok.txt"
+    "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/native.xiaomi.txt"
+    "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/native.amazon.txt"
     # Gambling
     "https://raw.githubusercontent.com/blocklistproject/Lists/master/gambling.txt"
     "https://raw.githubusercontent.com/hoshsadiq/adblock-nocoin-list/master/hosts.txt"
