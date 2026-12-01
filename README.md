@@ -53,9 +53,8 @@ when something changed. If a list would shrink by more than 30 % (e.g. a large s
 temporarily down), the run aborts without committing and simply tries again the next day.
 You can also start it manually under **Actions → Update lists → Run workflow**.
 
-To work on the sources locally, use `update.sh`:
-
-It checks source URL health, removes defunct entries, adds curated sources, and rebuilds the compiled `.txt` files.
+To work on the sources locally, use `update.sh`. It checks source URL health, removes
+defunct entries, adds curated sources, and rebuilds the compiled `.txt` files.
 
 ```bash
 # Check which source URLs are still alive
