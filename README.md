@@ -47,8 +47,15 @@ https://raw.githubusercontent.com/rotzbouf/pi-hole-dns-lists/master/gambling.txt
 
 ## Keeping the lists up to date
 
-The repository includes `update.sh` — a script to check source URL health,
-remove defunct entries, add curated sources, and rebuild the compiled `.txt` files.
+The `.txt` files are rebuilt automatically every day by the
+[Update lists](.github/workflows/update-lists.yml) GitHub Action and committed to `master`
+when something changed. If a list would shrink by more than 30 % (e.g. a large source is
+temporarily down), the run aborts without committing and simply tries again the next day.
+You can also start it manually under **Actions → Update lists → Run workflow**.
+
+To work on the sources locally, use `update.sh`:
+
+It checks source URL health, removes defunct entries, adds curated sources, and rebuilds the compiled `.txt` files.
 
 ```bash
 # Check which source URLs are still alive
