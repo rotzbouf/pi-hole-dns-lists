@@ -1,11 +1,13 @@
-name: Dependabot auto-merge
+name: Auto-merge
 
-# Mergt Dependabot-PRs mit Minor-/Patch-Updates automatisch (Squash),
-# sobald alle anderen Checks grün sind. Major-Updates bleiben manuell.
+# Mergt automatisch (Squash), sobald alle anderen Checks grün sind:
+#   - Dependabot-PRs mit Minor-/Patch-Updates (Major-Updates bleiben manuell)
+#   - PRs von Claude: Branch "claude/…" in diesem Repo, geöffnet vom Repo-Owner,
+#     kein Entwurf und ohne Label "no-automerge"
 
 on:
   pull_request:
-    types: [opened, reopened, synchronize]
+    types: [opened, reopened, synchronize, ready_for_review, unlabeled]
 
 permissions:
   contents: write
@@ -18,18 +20,39 @@ concurrency:
 
 jobs:
   automerge:
-    if: github.event.pull_request.user.login == 'dependabot[bot]'
+    if: >-
+      github.event.pull_request.user.login == 'dependabot[bot]' ||
+      (startsWith(github.event.pull_request.head.ref, 'claude/') &&
+       github.event.pull_request.head.repo.full_name == github.repository &&
+       github.event.pull_request.user.login == github.repository_owner &&
+       !github.event.pull_request.draft &&
+       !contains(github.event.pull_request.labels.*.name, 'no-automerge'))
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
       - name: Dependabot metadata
         id: meta
+        if: github.event.pull_request.user.login == 'dependabot[bot]'
         uses: dependabot/fetch-metadata@v3
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Decide
+        id: decide
+        env:
+          IS_DEPENDABOT: ${{ github.event.pull_request.user.login == 'dependabot[bot]' }}
+          UPDATE_TYPE: ${{ steps.meta.outputs.update-type }}
+        run: |
+          if [ "$IS_DEPENDABOT" != "true" ]; then
+            echo "Claude-PR → Auto-Merge."; echo "merge=true" >> "$GITHUB_OUTPUT"
+          elif [ "$UPDATE_TYPE" = "version-update:semver-minor" ] || [ "$UPDATE_TYPE" = "version-update:semver-patch" ]; then
+            echo "Dependabot $UPDATE_TYPE → Auto-Merge."; echo "merge=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Dependabot $UPDATE_TYPE → manuell."; echo "merge=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Wait for all other checks
-        if: contains(fromJSON('["version-update:semver-minor","version-update:semver-patch"]'), steps.meta.outputs.update-type)
+        if: steps.decide.outputs.merge == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
@@ -55,7 +78,7 @@ jobs:
           echo "Zeitüberschreitung beim Warten auf Checks."; exit 1
 
       - name: Merge
-        if: contains(fromJSON('["version-update:semver-minor","version-update:semver-patch"]'), steps.meta.outputs.update-type)
+        if: steps.decide.outputs.merge == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PR_URL: ${{ github.event.pull_request.html_url }}
