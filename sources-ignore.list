@@ -1,0 +1,10 @@
+# Sources that the weekly discovery (scripts/discover_sources.py) must never add again.
+# One URL per line. Removed in PR #12 as stale, redundant or unparseable:
+https://raw.githubusercontent.com/blocklistproject/Lists/master/malware.txt
+https://raw.githubusercontent.com/blocklistproject/Lists/master/ransomware.txt
+https://raw.githubusercontent.com/Spam404/lists/master/main-blacklist.txt
+https://raw.githubusercontent.com/StevenBlack/hosts/master/data/add.Spam/hosts
+https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/malware
+https://raw.githubusercontent.com/jonschipp/mal-dnssearch/master/mandiant_apt1.dns
+http://www.networksec.org/grabbho/block.txt
+http://sysctl.org/cameleon/hosts
