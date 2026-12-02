@@ -36,16 +36,11 @@ RECOMMENDED_NAMES=(
     "HaGeZi Threat Intelligence Feeds — malware, phishing, C&C"
     "ThreatFox — Malware-IOCs & C2-Server (abuse.ch)"
     "Phishing Database — active phishing domains"
-    "Spam404 — Scam & Spam-Seiten"
     "DandelionSprout Anti-Malware — Malware & Exploit-Domains"
     "DigitalSide Threat-Intel — aktuelle IOC-Domains (CERT Italia)"
     "BlockList Project — Scam & Fake-Seiten"
-    "BlockList Project — Malware"
     "BlockList Project — Phishing"
-    "BlockList Project — Ransomware"
     "BlockList Project — Fraud (Betrug & Missbrauch)"
-    "RPiList Malware — kuratierte Malware-Liste (DE)"
-    "RPiList Phishing — kuratierte Phishing-Domains (DE)"
     "HaGeZi Fake — Fake-Shops, Fake-News & Betrugsseiten"
     "CERT Poland — aktuelle Phishing & Malware-Domains"
     # Ads
@@ -62,6 +57,8 @@ RECOMMENDED_NAMES=(
     "BlockList Project — Ads (Werbung)"
     # Tracking
     "BlockList Project — Tracking"
+    "AdGuard CNAME-Tracker — getarnte First-Party-Tracker"
+    "StevenBlack 2o7Net — Adobe/Omniture-Tracking"
     # Telemetrie
     "Windows Spy Blocker — Microsoft-Telemetrie"
     "HaGeZi Native Apple — Apple-Telemetrie"
@@ -71,6 +68,7 @@ RECOMMENDED_NAMES=(
     "HaGeZi Native Amazon — Amazon-Telemetrie"
     # Gambling / Fakenews / Crypto
     "BlockList Project — Glücksspiel"
+    "HaGeZi Gambling — Glücksspiel (täglich gepflegt)"
     "NoCoin — Cryptomining-Domains"
     "StevenBlack Fakenews+Gambling — Kategorien-Erweiterung"
 )
@@ -80,16 +78,11 @@ RECOMMENDED_URLS=(
     "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/tif.txt"
     "https://threatfox.abuse.ch/downloads/hostfile/"
     "https://raw.githubusercontent.com/mitchellkrogza/Phishing.Database/master/phishing-domains-ACTIVE.txt"
-    "https://raw.githubusercontent.com/Spam404/lists/master/main-blacklist.txt"
     "https://raw.githubusercontent.com/DandelionSprout/adfilt/master/Alternate%20versions%20Anti-Malware%20List/AntiMalwareHosts.txt"
     "https://osint.digitalside.it/Threat-Intel/lists/latestdomains.txt"
     "https://raw.githubusercontent.com/blocklistproject/Lists/master/scam.txt"
-    "https://raw.githubusercontent.com/blocklistproject/Lists/master/malware.txt"
     "https://raw.githubusercontent.com/blocklistproject/Lists/master/phishing.txt"
-    "https://raw.githubusercontent.com/blocklistproject/Lists/master/ransomware.txt"
     "https://raw.githubusercontent.com/blocklistproject/Lists/master/fraud.txt"
-    "https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/malware"
-    "https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/phishing"
     "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake-onlydomains.txt"
     "https://hole.cert.pl/domains/domains.txt"
     # Ads
@@ -106,6 +99,8 @@ RECOMMENDED_URLS=(
     "https://raw.githubusercontent.com/blocklistproject/Lists/master/ads.txt"
     # Tracking
     "https://raw.githubusercontent.com/blocklistproject/Lists/master/tracking.txt"
+    "https://raw.githubusercontent.com/AdguardTeam/cname-trackers/master/data/combined_disguised_trackers_justdomains.txt"
+    "https://raw.githubusercontent.com/StevenBlack/hosts/master/data/add.2o7Net/hosts"
     # Telemetry
     "https://raw.githubusercontent.com/crazy-max/WindowsSpyBlocker/master/data/hosts/spy.txt"
     "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/native.apple.txt"
@@ -115,25 +110,21 @@ RECOMMENDED_URLS=(
     "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/native.amazon.txt"
     # Gambling
     "https://raw.githubusercontent.com/blocklistproject/Lists/master/gambling.txt"
+    "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/gambling-onlydomains.txt"
     "https://raw.githubusercontent.com/hoshsadiq/adblock-nocoin-list/master/hosts.txt"
     "https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/fakenews-gambling/hosts"
 )
 RECOMMENDED_CATS=(
-    # Threat (16)
+    # Threat (11)
     "threat"    # URLhaus
     "threat"    # HaGeZi TIF
     "threat"    # ThreatFox
     "threat"    # Phishing Database
-    "threat"    # Spam404
     "threat"    # DandelionSprout
     "threat"    # DigitalSide
     "threat"    # BlockList Scam
-    "threat"    # BlockList Malware
     "threat"    # BlockList Phishing
-    "threat"    # BlockList Ransomware
     "threat"    # BlockList Fraud
-    "threat"    # RPiList Malware
-    "threat"    # RPiList Phishing
     "threat"    # HaGeZi Fake
     "threat"    # CERT Poland
     # Ads (11)
@@ -148,8 +139,10 @@ RECOMMENDED_CATS=(
     "ads"       # Dan Pollock
     "ads"       # EasyList
     "ads"       # BlockList Ads
-    # Tracking (1)
+    # Tracking (3)
     "tracking"  # BlockList Tracking
+    "tracking"  # AdGuard CNAME
+    "tracking"  # StevenBlack 2o7Net
     # Telemetry (6)
     "telemetry" # Windows Spy Blocker
     "telemetry" # HaGeZi Native Apple
@@ -157,8 +150,9 @@ RECOMMENDED_CATS=(
     "telemetry" # HaGeZi Native TikTok
     "telemetry" # HaGeZi Native Xiaomi
     "telemetry" # HaGeZi Native Amazon
-    # Gambling (3)
+    # Gambling (4)
     "gambling"  # BlockList Gambling
+    "gambling"  # HaGeZi Gambling
     "gambling"  # NoCoin
     "gambling"  # StevenBlack Fakenews+Gambling
 )
