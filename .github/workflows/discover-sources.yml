@@ -1,0 +1,59 @@
+name: Discover sources
+
+# Sucht wöchentlich in geprüften Katalogen (Firebog: nur ✓-Listen, HaGeZi native.*)
+# nach neuen Quellen und trägt sie direkt in die .list-Dateien auf master ein.
+# Schutz (siehe scripts/discover_sources.py):
+#   - nur Quellen mit mindestens MIN_NEW_DOMAINS Domains, die noch fehlen
+#   - die .txt-Datei der Kategorie darf dadurch nicht über MAX_TXT_MB wachsen
+#   - höchstens MAX_NEW_SOURCES neue Quellen pro Lauf
+#   - URLs in sources-ignore.list werden nie aufgenommen
+# Die .txt-Dateien baut der nächste tägliche Lauf von "Update lists" neu.
+
+on:
+  schedule:
+    - cron: "41 3 * * 1"   # montags ca. 04:41 MEZ / 05:41 MESZ
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-lists     # nie gleichzeitig mit "Update lists" auf master pushen
+  cancel-in-progress: false
+
+env:
+  MIN_NEW_DOMAINS: 100
+  MAX_TXT_MB: 80
+  MAX_NEW_SOURCES: 5
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Find and add new sources
+        id: discover
+        run: python3 scripts/discover_sources.py --report "$RUNNER_TEMP/report.md"
+
+      - name: Job summary
+        if: always()
+        run: cat "$RUNNER_TEMP/report.md" >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
+
+      - name: Commit and push
+        if: steps.discover.outputs.added != '0'
+        run: |
+          if git diff --quiet -- '*.list'; then
+            echo "Keine Änderungen."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- '*.list'
+          git commit -q -F - <<MSG
+          chore(sources): ${{ steps.discover.outputs.added }} neue Quelle(n) aus geprüften Katalogen
+
+          $(cat "$RUNNER_TEMP/report.md")
+          MSG
+          git push

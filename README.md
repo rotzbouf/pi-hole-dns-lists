@@ -53,6 +53,15 @@ when something changed. If a list would shrink by more than 30 % (e.g. a large s
 temporarily down), the run aborts without committing and simply tries again the next day.
 You can also start it manually under **Actions → Update lists → Run workflow**.
 
+New sources are added automatically every Monday by the
+[Discover sources](.github/workflows/discover-sources.yml) workflow. It looks at vetted
+catalogs only ([firebog.net](https://firebog.net/) lists marked ✓ and the HaGeZi `native.*`
+telemetry lists) and adds a source to its `.list` file when it brings at least 100 new
+domains, keeps the category's `.txt` under 80 MB, and is not listed in
+[`sources-ignore.list`](sources-ignore.list). At most 5 sources are added per run; the
+commit message lists what was added and why others were skipped. To get rid of a source
+for good, remove it from its `.list` file and add the URL to `sources-ignore.list`.
+
 To work on the sources locally, use `update.sh`. It checks source URL health, removes
 defunct entries, adds curated sources, and rebuilds the compiled `.txt` files.
 
