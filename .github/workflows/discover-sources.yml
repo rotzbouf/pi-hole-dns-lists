@@ -32,6 +32,10 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v7
+        with:
+          # Neuesten Stand des Branches holen, nicht den Commit beim Auslösen:
+          # Ein wartender zweiter Lauf baut so auf dem Commit des ersten auf.
+          ref: ${{ github.ref_name }}
 
       - name: Find and add new sources
         id: discover
