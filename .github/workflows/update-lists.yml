@@ -5,6 +5,8 @@ name: Update lists
 # Schutz: Schrumpft eine Liste um mehr als MAX_SHRINK_PERCENT (z. B. weil eine
 # große Quelle gerade nicht erreichbar ist), wird nichts committet und der Lauf
 # schlägt fehl. Am nächsten Tag wird automatisch neu versucht.
+# Schlägt ein Lauf fehl, wird ein Issue mit dem Label "update-failed" geöffnet
+# (bzw. das offene kommentiert). Der nächste erfolgreiche Lauf schließt es wieder.
 
 on:
   schedule:
@@ -13,6 +15,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: update-lists
@@ -72,3 +75,36 @@ jobs:
           git add -- '*.txt'
           git commit -q -m "chore(lists): automatic update $(date -u +%Y-%m-%d)"
           git push
+
+      - name: Open issue on failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          gh label create update-failed --repo "$REPO" --color d73a4a \
+            --description "Automatisches Listen-Update fehlgeschlagen" 2>/dev/null || true
+          issue=$(gh issue list --repo "$REPO" --label update-failed --state open \
+            --json number --jq '.[0].number // empty')
+          msg="Das Listen-Update vom $(date -u +%Y-%m-%d) ist fehlgeschlagen: $RUN_URL"
+          if [ -n "$issue" ]; then
+            gh issue comment "$issue" --repo "$REPO" --body "$msg"
+          else
+            gh issue create --repo "$REPO" --label update-failed \
+              --title "Listen-Update fehlgeschlagen" \
+              --body "$msg
+
+          Die Listen wurden nicht aktualisiert. Dieses Issue wird beim nächsten erfolgreichen Lauf automatisch geschlossen."
+          fi
+
+      - name: Close open failure issue
+        if: success()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          for n in $(gh issue list --repo "$REPO" --label update-failed --state open --json number --jq '.[].number'); do
+            gh issue close "$n" --repo "$REPO" --comment "Wieder erfolgreich: $RUN_URL"
+          done
