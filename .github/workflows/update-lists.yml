@@ -5,6 +5,8 @@ name: Update lists
 # Schutz: Schrumpft eine Liste um mehr als MAX_SHRINK_PERCENT (z. B. weil eine
 # große Quelle gerade nicht erreichbar ist), wird nichts committet und der Lauf
 # schlägt fehl. Am nächsten Tag wird automatisch neu versucht.
+# Bei einem manuellen Start kann die Schrumpf-Prüfung mit allow_shrink=true
+# einmalig übersprungen werden (die 95-MB-Grenze gilt immer).
 # Schlägt ein Lauf fehl, wird ein Issue mit dem Label "update-failed" geöffnet
 # (bzw. das offene kommentiert). Der nächste erfolgreiche Lauf schließt es wieder.
 
@@ -12,6 +14,11 @@ on:
   schedule:
     - cron: "17 4 * * *"   # täglich ca. 05:17 MEZ / 06:17 MESZ
   workflow_dispatch:
+    inputs:
+      allow_shrink:
+        description: "Schrumpf-Prüfung einmalig überspringen (z. B. nach bewusstem Entfernen von Quellen). Die 95-MB-Grenze gilt weiter."
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -44,6 +51,8 @@ jobs:
         run: ./update.sh --generate
 
       - name: Sanity check
+        env:
+          ALLOW_SHRINK: ${{ inputs.allow_shrink || false }}
         run: |
           fail=0
           for f in *.txt; do
@@ -51,7 +60,9 @@ jobs:
             new=$(wc -l < "$f")
             mb=$(( $(stat -c %s "$f") / 1024 / 1024 ))
             echo "$f: $old -> $new Domains, ${mb} MB"
-            if [ "$old" -gt 0 ] && [ $(( new * 100 )) -lt $(( old * (100 - MAX_SHRINK_PERCENT) )) ]; then
+            if [ "$ALLOW_SHRINK" = "true" ]; then
+              echo "::notice file=$f::Schrumpf-Prüfung per allow_shrink übersprungen."
+            elif [ "$old" -gt 0 ] && [ $(( new * 100 )) -lt $(( old * (100 - MAX_SHRINK_PERCENT) )) ]; then
               echo "::error file=$f::$f ist von $old auf $new Domains geschrumpft (mehr als ${MAX_SHRINK_PERCENT} %). Kein Commit."
               fail=1
             fi
