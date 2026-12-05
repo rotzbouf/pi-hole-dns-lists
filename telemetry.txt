@@ -280,6 +280,7 @@ aes.ap-southeast.3px.axp.amazon-adsystem.com
 aes.eu-central.3px.axp.amazon-adsystem.com
 aes.eu-south.ono.axp.amazon-adsystem.com
 aes.eu-west.3px.axp.amazon-adsystem.com
+aes.eu-west.live-events.ono.axp.amazon-adsystem.com
 aes.eu-west.ono.axp.amazon-adsystem.com
 aes.fe.ono.axp.amazon-adsystem.com
 aes.us-east.3px.axp.amazon-adsystem.com
@@ -797,19 +798,20 @@ cell5002.pdx.stv.event-na.ads-gamma.aps.amazon-adsystem.com
 cell7001.iad.mobile.bid-na.ads.aps.amazon-adsystem.com
 cell7001.iad.mobile.event-na.ads.aps.amazon-adsystem.com
 cell7001.iad.spp.bid-na.ads.aps.amazon-adsystem.com
+cell7001.iad.spp.event-na.ads.aps.amazon-adsystem.com
 cell7001.iad.stv.bid-na.ads.aps.amazon-adsystem.com
 cell7001.iad.stv.event-na.ads.aps.amazon-adsystem.com
 cell7001.iad.web.bid-na.ads.aps.amazon-adsystem.com
 cell7002.pdx.mobile.bid-na.ads.aps.amazon-adsystem.com
-cell7002.pdx.mobile.event-na.ads.aps.amazon-adsystem.com
+cell7002.pdx.pg.event-na.ads.aps.amazon-adsystem.com
 cell7002.pdx.spp.bid-na.ads.aps.amazon-adsystem.com
 cell7002.pdx.stv.bid-na.ads.aps.amazon-adsystem.com
 cell7002.pdx.stv.event-na.ads.aps.amazon-adsystem.com
 cell7002.pdx.web.bid-na.ads.aps.amazon-adsystem.com
 cell7011.fra.mobile.bid-eu.ads.aps.amazon-adsystem.com
 cell7011.fra.mobile.event-eu.ads.aps.amazon-adsystem.com
+cell7011.fra.stv.event-eu.ads.aps.amazon-adsystem.com
 cell7011.fra.web.bid-eu.ads.aps.amazon-adsystem.com
-cell7021.sin.mobile.bid-fe.ads.aps.amazon-adsystem.com
 cell8001.iad.mobile.bid-na.ads.aps.amazon-adsystem.com
 cell8001.iad.mobile.event-na.ads.aps.amazon-adsystem.com
 cell8001.iad.pg.event-na.ads.aps.amazon-adsystem.com
@@ -920,7 +922,6 @@ cstat.apple.com.edgesuite.net
 cstat.cdn-apple.com
 cstat.g.aaplimg.com
 cu.nextlgsdp.com
-cupid.ad.xiaomi.com
 cupid.ptqy.gitv.tv
 customerevents.netflix.com
 cv.nextlgsdp.com
@@ -1175,7 +1176,6 @@ fr.resolver.msg.global.xiaomi.net
 fr.tv.global.mi.com
 fra.mobile.bid-eu.ads.aps.amazon-adsystem.com
 fra.mobile.event-eu.ads.aps.amazon-adsystem.com
-fra.stv.event-eu.ads.aps.amazon-adsystem.com
 fra.web.bid-eu.ads.aps.amazon-adsystem.com
 freeform-events.apple.com
 frontier-us-ttp2.capcutw.us
@@ -1470,7 +1470,6 @@ it.tv.global.mi.com
 je.nextlgsdp.com
 jm.nextlgsdp.com
 jo.nextlgsdp.com
-jobsewebdisk.sponsored-ads-eu.jobs.amazon.co.za
 jp.info.lgsmartad.com
 jp.lgtvsdp.com
 jp.nextlgsdp.com
@@ -1516,7 +1515,6 @@ live-video-log16-normal-useastred.tiktokv.eu
 live.miphone.pandora.xiaomi.com
 live.rads.msn.com
 lk.nextlgsdp.com
-location-i18n.tiktok.com
 location-i18n.tiktokv.com
 location-ie.tiktokv.eu
 location-sg.tiktokv.com
@@ -2184,6 +2182,7 @@ rtlog16-normal.tiktokv.com
 rtlog16-platform-useast5.us.tiktokv.com
 rtlog16-tmp-normal-useast1a.tiktokv.com
 rtlog17-normal-alisg.tiktokv.com
+rtlog17-normal-alisg.tiktokv.com.www.sterenwifi.com
 rtlog17-normal-useast1a.tiktokv.com
 rtlog17-normal-useast2a.tiktokv.com
 rtlog17-normal.tiktokv.com
@@ -2550,7 +2549,6 @@ staging.api.zhuti.n.xiaomi.com
 staging.appapi.n.xiaomi.com
 staging.hk.mibi.xiaomi.com
 staging.market.n.xiaomi.com
-staging.mibi.xiaomi.com
 staging.stat.pt.xiaomi.com
 standard-1.eu-south-2.prod.adserver.pubtech.amazon.dev
 start.digitaltext.rtl.de
@@ -2578,7 +2576,6 @@ stv.bid-eu.ads.aps.amazon-adsystem.com
 stv.bid-na.ads-beta.aps.amazon-adsystem.com
 stv.bid-na.ads-gamma.aps.amazon-adsystem.com
 stv.bid-na.ads.aps.amazon-adsystem.com
-stv.event-eu.ads.aps.amazon-adsystem.com
 stv.event-na.ads-beta.aps.amazon-adsystem.com
 stv.event-na.ads-gamma.aps.amazon-adsystem.com
 stv.event-na.ads.aps.amazon-adsystem.com
@@ -2807,7 +2804,6 @@ us-east.3px.axp.amazon-adsystem.com
 us-east.aps.axp.amazon-adsystem.com
 us-east.live-events.ono.axp.amazon-adsystem.com
 us-east.ono.axp.amazon-adsystem.com
-us-report.gras.samsungdm.com
 us-west-1-1.telemetry.insights.video.a2z.com
 us-west-1-2.telemetry.insights.video.a2z.com
 us-west-1-3.telemetry.insights.video.a2z.com
@@ -2984,6 +2980,7 @@ ws.assoc-amazon.com
 ws.nextlgsdp.com
 wtradv.market.xiaomi.com
 www.assoc-amazon.ca
+www.assoc-amazon.co.uk
 www.assoc-amazon.com
 www.assoc-amazon.de
 www.assoc-amazon.es
@@ -3002,6 +2999,7 @@ www.samsungrm.com
 www.samsungrm.net
 www.samsungtvads.com
 www.traffic-media.co
+www.traffic-media.co.uk
 x2.vindicosuite.com
 xadx.file.market.xiaomi.com
 xblgdvrassets3010.blob.core.windows.net
