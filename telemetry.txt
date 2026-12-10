@@ -559,7 +559,6 @@ app.migc.xiaomi.com
 app.miui.com
 app.xiaomi.com
 applab-sdk.amazon.com
-applemediaservices.com
 applog.snssdk.com
 appstore.cdn.pandora.xiaomi.com
 appstore.pandora.xiaomi.com
