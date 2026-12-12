@@ -156,7 +156,6 @@ acr-mx-prd.samsungcloud.tv
 acr-nz-prd.samsungcloud.tv
 acr-us-prd.samsungcloud.tv
 acr0.samsungcloudsolution.com
-activity.browser.intl.miui.com
 activity.hybrid.xiaomi.com
 ad-drcn.media.dbankcloud.cn
 ad-format-i18n.tiktokv.com
@@ -168,7 +167,6 @@ ad-format-ttp2.us.tiktokv.com
 ad-format.tiktokv.eu
 ad-format.us.tiktokv.com
 ad-format16-normal-useastred.tiktokv.eu
-ad-inserter.alphonso.tv
 ad-instantpage-i18n.tiktokv.com
 ad-instantpage-ie.tiktokv.eu
 ad-instantpage-ru.tiktokv.com
@@ -345,6 +343,7 @@ ai.lgsmartad.com
 ai.nextlgsdp.com
 aic-gfts.nextlgsdp.com
 aic-ngfts.lge.com
+aic.ads.lgtvcommon.com
 aic.api.adts.lgtvcommon.com
 aic.cdpbeacon.lgtvcommon.com
 aic.cdpbeacon2.lgtvcommon.com
@@ -368,7 +367,6 @@ al.ad.lgsmartad.com
 al.info.lgsmartad.com
 al.lgsmartad.com
 al.nextlgsdp.com
-alb-ais-prod-lb.alphonso.tv
 alexa-hybrid-interaction-log-config-prod-na.s3.amazonaws.com
 alexa-mobile-analytics-configuration-prod.s3.amazonaws.com
 alexa-mobile-analytics-configuration-prod.s3.us-east-1.amazonaws.com
@@ -423,7 +421,6 @@ analytics-v6.tiktok.com
 analytics-v6.tiktok.com.edgesuite.net
 analytics-v6.tiktok.com.ttdns2.com
 analytics.bigdata.samsung.com
-analytics.ff.avast.sec.miui.com
 analytics.mpay.samsung.com
 analytics.samsungedo.com
 analytics.samsungknox.com
@@ -479,7 +476,6 @@ ap-southeast-2-3.telemetry.insights.video.a2z.com
 ap-southeast.3px.axp.amazon-adsystem.com
 ap-southeast.aps.axp.amazon-adsystem.com
 api-adservices.apple.com
-api-analytics-qa.samsungknox.com
 api-dooh.samsungads.com
 api-gps-em.hismarttv.com
 api-gps-na.hismarttv.com
@@ -488,17 +484,13 @@ api-launcher-em.hismarttv.com
 api-launcher-na.hismarttv.com
 api-mf1.meta.ndmdhs.com
 api-rec.stellar.intl.miui.com
-api-samsung.swypeconnect.com
 api.accelerator.intl.miui.com
-api.account.preview.n.xiaomi.net
-api.activity.browser.intl.miui.com
 api.ad.intl.xiaomi.com
 api.ad.xiaomi.com
 api.ads.xiaomi.com
 api.adts.lgtvcommon.com
 api.aurogon.intl.miui.com
 api.bbs.miui.com
-api.browser.intl.miui.com
 api.brs.intl.miui.com
 api.calendar.intl.miui.com
 api.cid.samba.tv
@@ -543,7 +535,6 @@ api.us-west-2.aiv-delivery.net
 api.us.hismarttv.com
 api.xmpush.global.xiaomi.com
 api.xmpush.xiaomi.com
-apkrep.ff.avast.sec.miui.com
 apm-ap.yun.hihonor.com
 apm-eu.yun.hihonor.com
 apm-fr.yun.hihonor.com
@@ -612,7 +603,6 @@ au-ad-lgsmartad-com.aws-prd.net
 au-info-lgsmartad-com.aws-prd.net
 au-rdx2-lgtvsdp-com.aws-prd.net
 au.ad.lgsmartad.com
-au.ff.avast.sec.miui.com
 au.info.lgsmartad.com
 au.lgsmartad.com
 au.nextlgsdp.com
@@ -626,7 +616,6 @@ auth-launcher-na.hismarttv.com
 auth-na.hismarttv.com
 auth.api.gitv.tv
 auth.be.sec.miui.com
-auth.ff.avast.sec.miui.com
 authbe.sec.intl.miui.com
 aviary.amazon.co.jp
 aviary.amazon.com
@@ -834,7 +823,6 @@ bss.pandora.xiaomi.com
 bt.nextlgsdp.com
 bucyhq2.alphonso.tv
 budwoc80.alphonso.tv
-bugreport.pt.xiaomi.com
 bugreport.xiaomi.net
 bugs.firebat.prime-video.amazon.dev
 burmsde90.alphonso.tv
@@ -855,14 +843,15 @@ by.ad.lgsmartad.com
 by.info.lgsmartad.com
 by.nextlgsdp.com
 by.rdx2.lgtvsdp.com
-by.rdx2.nextlgsdp.com
 by.tv.global.mi.com
 bz-ad-lgsmartad-com.aws-prd.net
 bz-info-lgsmartad-com.aws-prd.net
 bz-rdx2-lgtvsdp-com.aws-prd.net
 bz.ad.lgsmartad.com
+bz.info.lgsmartad.com
 bz.lgsmartad.com
 bz.nextlgsdp.com
+bz.rdx2.lgtvsdp.com
 bzgjx81.alphonso.tv
 bzyzph9.alphonso.tv
 c.amazon-adsystem.com
@@ -920,7 +909,6 @@ cdn-vfw-us-test.amazon-adsystem.com
 cdn-xp-ingest-ab.v.aaplimg.com
 cdn-xp-ingest.edge.apple
 cdn.ad.xiaomi.com
-cdn.alphonso.tv
 cdn.atdmt.com
 cdn.exp.xiaomi.com
 cdn.fds-ssl.api.xiaomi.com
@@ -1060,7 +1048,7 @@ cell7002.pdx.stv.event-na.ads.aps.amazon-adsystem.com
 cell7002.pdx.web.bid-na.ads.aps.amazon-adsystem.com
 cell7011.fra.mobile.bid-eu.ads.aps.amazon-adsystem.com
 cell7011.fra.mobile.event-eu.ads.aps.amazon-adsystem.com
-cell7011.fra.stv.event-eu.ads.aps.amazon-adsystem.com
+cell7011.fra.spp.event-eu.ads.aps.amazon-adsystem.com
 cell7011.fra.web.bid-eu.ads.aps.amazon-adsystem.com
 cell8001.iad.mobile.bid-na.ads.aps.amazon-adsystem.com
 cell8001.iad.mobile.event-na.ads.aps.amazon-adsystem.com
@@ -1087,7 +1075,7 @@ cell8005.iad.web.bid-na.ads.aps.amazon-adsystem.com
 cell8006.pdx.web.bid-na.ads.aps.amazon-adsystem.com
 cell8011.fra.mobile.bid-eu.ads.aps.amazon-adsystem.com
 cell8011.fra.mobile.event-eu.ads.aps.amazon-adsystem.com
-cell8011.fra.pg.event-eu.ads.aps.amazon-adsystem.com
+cell8011.fra.spp.event-eu.ads.aps.amazon-adsystem.com
 cell8011.fra.stv.bid-eu.ads.aps.amazon-adsystem.com
 cell8011.fra.stv.event-eu.ads.aps.amazon-adsystem.com
 cell8011.fra.web.bid-eu.ads.aps.amazon-adsystem.com
@@ -1206,7 +1194,6 @@ connect-drru.dbankcloud.cn
 connect-drru.hispace.dbankcloud.cn
 connect-drru.hispace.dbankcloud.ru
 connecttv.pelmorex.com
-console.admin.xmpush.xiaomi.com
 control-zoo-dai-default.tvinteractive.tv
 control.tvinteractive.tv
 control2.tvinteractive.tv
@@ -1335,7 +1322,6 @@ degea.alphonso.tv
 dev-apigw.samsungdmroute.com
 dev.api.zhuti.n.xiaomi.com
 dev.market.n.xiaomi.com
-dev.staging.api.developer.n.xiaomi.com
 device-metrics-us-2.amazon.com
 device-metrics-us-ud.amazon.com
 device-metrics-us.amazon.com
@@ -1405,9 +1391,9 @@ dtsif22.alphonso.tv
 dtyjiik06.alphonso.tv
 dueypce56.alphonso.tv
 dufqih18.alphonso.tv
-dvb.pandora.xiaomi.com
 dvb.pre.pandora.xiaomi.com
 dwbrhfm60.alphonso.tv
+dxjbfxov74.alphonso.tv
 dz-ad-lgsmartad-com.aws-prd.net
 dz-info-lgsmartad-com.aws-prd.net
 dz-rdx2-lgtvsdp-com.aws-prd.net
@@ -1454,7 +1440,6 @@ eg.rdx2.lgtvsdp.com
 eg.rdx2.nextlgsdp.com
 eg.tv.global.mi.com
 egmfuqki23.alphonso.tv
-egs.samsungallstore.com
 eh.nextlgsdp.com
 ehg-samsungusa.hitbox.com
 eic.ads.lgtvcommon.com
@@ -1473,6 +1458,7 @@ endpoint.prod.us-east-1.forester.a2z.com
 endpoint.prod.us-west-2.forester.a2z.com
 ennef96.alphonso.tv
 eoydhe10.alphonso.tv
+epuvkyag16.alphonso.tv
 eqdrews7.alphonso.tv
 er-rdx2-lgtvsdp-com.aws-prd.net
 er.nextlgsdp.com
@@ -1504,7 +1490,6 @@ eu-acr-aws16.alphonso.tv
 eu-acr-aws17.alphonso.tv
 eu-acr-aws18.alphonso.tv
 eu-acr-aws19.alphonso.tv
-eu-acr-aws2.alphonso.tv
 eu-acr-aws20.alphonso.tv
 eu-acr-aws21.alphonso.tv
 eu-acr-aws22.alphonso.tv
@@ -1730,17 +1715,10 @@ experiments.apple.com.edgekey.net
 extlog.snssdk.com
 extranet.ap-south-1.miui-l7-feedback.gualne84bg.elb.xiaomi.com
 extranet.ap-south-1.miui-l7-feedback.y5qvxdjy6g.elb.xiaomi.com
-extranet.ap-southeast-1.miui-l7-feedback.d6ocem01vo.elb.xiaomi.com
 extranet.ap-southeast-1.miui-l7-feedback.qkou0akepj.elb.xiaomi.com
 extranet.ap-southeast-1.miui-l7-feedback.s3hawgekth.elb.xiaomi.com
 extranet.c3.bigdata-l7-dp-lan.x0x8wmy6im.elb.xiaomi.com
-extranet.c3.bigdata-l7-trackservice.nbnpzmfyom.elb.xiaomi.com
 extranet.c3.feedback.2ddfrkx42q.elb.xiaomi.com
-extranet.c3.miui-l7-feedback.1irknwwveg.elb.xiaomi.com
-extranet.c4.miui-l7-feedback.izsagsovue.elb.xiaomi.com
-extranet.c4.miui-l7-feedback.q2fo3bs76f.elb.xiaomi.com
-extranet.eu-east-1.miui-l7-feedback.c7qiwffdmn.elb.xiaomi.com
-extranet.eu-east-1.miui-l7-feedback.fvlyh0lisv.elb.xiaomi.com
 eyndphse57.alphonso.tv
 facemap.foldlife.net
 fast.samsung-benelux.demdex.net
@@ -1867,6 +1845,8 @@ fr.resolver.msg.global.xiaomi.net
 fr.tv.global.mi.com
 fra.mobile.bid-eu.ads.aps.amazon-adsystem.com
 fra.mobile.event-eu.ads.aps.amazon-adsystem.com
+fra.spp.event-eu.ads.aps.amazon-adsystem.com
+fra.stv.event-eu.ads.aps.amazon-adsystem.com
 fra.web.bid-eu.ads.aps.amazon-adsystem.com
 freeform-events.apple.com
 frontier-us-ttp2.capcutw.us
@@ -1936,6 +1916,7 @@ gh.lgsmartad.com
 gh.nextlgsdp.com
 gi.nextlgsdp.com
 gixtvwwny43.alphonso.tv
+gkfxukzr82.alphonso.tv
 gl.nextlgsdp.com
 gld.samsungosp.com
 gldduprk3.alphonso.tv
@@ -2211,7 +2192,6 @@ hybrid.miui.com
 hzcecjl9.alphonso.tv
 hzcjehtc7.alphonso.tv
 i-stream.pl
-i.api.xmpush.xiaomi.com
 i.snssdk.com
 i.xiaomi.com
 iad-apple.com.akadns.net
@@ -2282,8 +2262,8 @@ il.ad.lgsmartad.com
 il.info.lgsmartad.com
 il.lgsmartad.com
 il.nextlgsdp.com
-il.rdx2.lgtvsdp.com
 il.rdx2.nextlgsdp.com
+ilopjbzx68.alphonso.tv
 iluvtsmu17.alphonso.tv
 im-info-lgsmartad-com.aws-prd.net
 im.nextlgsdp.com
@@ -2308,22 +2288,20 @@ in.nextlgsdp.com
 in.rdx2.lgtvsdp.com
 in.rdx2.nextlgsdp.com
 in.tv.global.mi.com
-india.activity.browser.intl.miui.com
 india.miui.com
 inf.miui.com
 info.analysis.kp.sec.miui.com
 info.lgsmartad.com
 inmdgvv25.alphonso.tv
+inmqvyek36.alphonso.tv
 insideruser.trafficmanager.net
 insights.video.a2z.com
 internalcheck.apple.com
 intl.up.w.xk.miui.com
-intranet.c3.bigdata-l7-trackservice.eup4xvxeqr.elb.xiaomi.com
 invitation.samsungiotcloud.com
 invoice.netroam.mihome.xiaomi.net
 io.nextlgsdp.com
 ioaoyyl3.alphonso.tv
-ip-info.ff.avast.sec.miui.com
 ip.ptqy.gitv.tv
 iphonesubmissions-old.apple.com
 iphonesubmissions.apple.com
@@ -2424,6 +2402,7 @@ jupiter.sys.miui.com
 jzbznqbz81.alphonso.tv
 jzzuvzq98.alphonso.tv
 kalhiwv76.alphonso.tv
+kdzehozc95.alphonso.tv
 ke-ad-lgsmartad-com.aws-prd.net
 ke-info-lgsmartad-com.aws-prd.net
 ke-rdx2-lgtvsdp-com.aws-prd.net
@@ -2434,6 +2413,7 @@ keqjpb57.alphonso.tv
 kfkggmwj1.alphonso.tv
 kg-ad-lgsmartad-com.aws-prd.net
 kg-info-lgsmartad-com.aws-prd.net
+kg-rdx2-lgtvsdp-com.aws-prd.net
 kg.ad.lgsmartad.com
 kg.info.lgsmartad.com
 kg.lgsmartad.com
@@ -2762,7 +2742,6 @@ lb.nextlgsdp.com
 lb1.www.ms.akadns.net
 lbqzzcxzb4.alphonso.tv
 lbrgfl89.alphonso.tv
-lbs-samsung.swypeconnect.com
 lc.lgsmartad.com
 lc.nextlgsdp.com
 lcrrqcz39.alphonso.tv
@@ -2802,10 +2781,10 @@ lk.nextlgsdp.com
 llohtzbd55.alphonso.tv
 lmhnduqing0.alphonso.tv
 lmlfikv7.alphonso.tv
+location-i18n.tiktok.com
 location-i18n.tiktokv.com
 location-ie.tiktokv.eu
 location-sg.tiktokv.com
-location-ttp2.tiktokv.eu
 location-ttp2.tiktokv.us
 location-ttp2.tiktokw.eu
 location-ttp2.tiktokw.us
@@ -2862,7 +2841,6 @@ log-phx.tiktokv.com
 log-ru.tiktokv.com
 log-sg.capcutapi.com
 log-snssdk.tiktokv-us.com
-log-tiktok.byteoversea.net
 log-v2-boot.capcutapi.com
 log-va-useast2a.tiktokv.com
 log-va.capcutapi.com
@@ -2871,7 +2849,6 @@ log.ad.xiaomi.com
 log.byteoversea.com
 log.capcutapi.us
 log.internetat.tv
-log.pt.xiaomi.com
 log.snssdk.com
 log.tiktokv.com
 log.tiktokv.eu
@@ -2901,6 +2878,7 @@ log19-applog-useast1a.tiktokv.com
 log19-applog-useast2a.tiktokv.com
 log19-applog-useast5.us.tiktokv.com
 log19-normal-alisg.tiktokv.com
+log19-normal-alisg.tiktokv.com.www.sterenwifi.com
 log19-normal-no1a.tiktokv.eu
 log19-normal-useast1a.tiktokv.com
 log19-normal-useast2a.tiktokv.com
@@ -2920,10 +2898,6 @@ log22-normal-zr-useast1a.tiktokv.com
 log22-normal-zr.tiktokv.com
 log22-normal.capcutapi.com
 log22-normal.tiktokv.com
-log3-normal-c-alisg.tiktokv.com
-log3-normal-c-alisg.tiktokv.com.w.kunlunsl.com
-log3-normal-c-useast1a.tiktokv.com
-log3-normal-c-useast1a.tiktokv.com.w.kunlunsl.com
 log31-normal-alisg.tiktokv.com
 log31-normal-no1a.tiktokv.eu
 log31-normal-sg.capcutapi.com
@@ -2963,7 +2937,6 @@ log9-normal-c-useast1a.tiktokv.com.ecdnx.com
 logbak.hicloud.com
 logbk.tiktokv.com
 logonext.tv.kuyun.com
-logs.n.xiaomi.com
 logservice-dra.dt.hihonorcloud.com
 logservice-dra.platform.hicloud.com
 logservice-drcn.dt.hihonorcloud.com
@@ -3035,13 +3008,13 @@ ma-ad-lgsmartad-com.aws-prd.net
 ma-info-lgsmartad-com.aws-prd.net
 ma-rdx2-lgtvsdp-com.aws-prd.net
 ma.ad.lgsmartad.com
-ma.info.lgsmartad.com
 ma.lgsmartad.com
 ma.nextlgsdp.com
 mads-eu.amazon.com
 mads-fe.amazon.com
 mads.amazon-adsystem.com
 mads.amazon.com
+madtgnzd37.alphonso.tv
 maizhenapi.ad.xiaomi.com
 maliva-mcs-useast2a.byteoversea.com
 maliva-mcs.byteoversea.com
@@ -3073,7 +3046,6 @@ mcs-i18n.tiktok.com
 mcs-ie.tiktokw.eu
 mcs-ie2.tiktokw.eu
 mcs-normal-sg.capcutapi.com
-mcs-tiktok.byteoversea.net
 mcs-ttp2.tiktokv.us
 mcs-ttp2.us.tiktok.com
 mcs-v2-boot.capcutapi.com
@@ -3117,7 +3089,6 @@ mercury-sdk.snssdk.com
 mercury-staging.alphonso.tv
 mercury.alphonso.tv
 metok.sys.miui.com
-metric.account-samsung.com
 metrics-ad-drcn.dt.hihonorcloud.com
 metrics-appdistribute-drcn.dt.hihonorcloud.com
 metrics-basecloud-drcn.dt.hihonorcloud.com
@@ -3177,10 +3148,8 @@ miadhqsm4.alphonso.tv
 mibi.api.xiaomi.com
 mibi.stat.pt.xiaomi.com
 mibi.xiaomi.com
-micloudevents.preview.n.xiaomi.com
 midland.logs.roku.com
 migc.g.mi.com
-milink.pandora.xiaomi.com
 minerva.devices.a2z.com
 mis.g.mi.com
 misc.pandora.xiaomi.com
@@ -3270,7 +3239,6 @@ mon-va.tiktokv.com
 mon.be.xiaomi.com
 mon.byteoversea.com
 mon.capcutapi.us
-mon.n.xiaomi.com
 mon.snssdk.com
 mon.tiktokv.com
 mon.tiktokv.eu
@@ -3294,7 +3262,6 @@ mon32-normal-zr-useast1a.tiktokv.com
 mon32-normal.capcutapi.com
 monbk.tiktokv.com
 monitor.pt.ai.xiaomi.com
-monitor.scf.pt.xiaomi.com
 mopezmv99.alphonso.tv
 mos-ortb-api.ad.intl.xiaomi.com
 mosapi.ad.intl.xiaomi.com
@@ -3384,7 +3351,6 @@ na.nextlgsdp.com
 naassttei6.alphonso.tv
 native.feedback.miui.com
 nav.browser.miui.com
-nav.sec.miui.com
 nbacc1.alphonso.tv
 nbc-jite.nbcuni.com
 nc.nextlgsdp.com
@@ -3633,7 +3599,6 @@ plbusiness.samsung.com
 plgeg8.alphonso.tv
 plkobncx46.alphonso.tv
 pm.nextlgsdp.com
-pmir.sec.miui.com
 pmmqf78.alphonso.tv
 pn.nextlgsdp.com
 pokopxf2.alphonso.tv
@@ -3745,7 +3710,7 @@ qwapi.com
 qwugshbh08.alphonso.tv
 r.browser.intl.miui.com
 r.browser.miui.com
-r.sg.sec.miui.com
+ra1.xlmc.sec.miui.com
 rad.live.com
 rad.msn.com
 radarsubmissions.apple.com
@@ -3786,7 +3751,6 @@ remoteconfig-dre.platform.hihonorcloud.com
 remoteconfig-uat-drcn.platform.hihonorcloud.com
 report.diagnostic.networking.aws.dev
 report.gras.samsungdm.com
-report.n.xiaomi.com
 reports.wes.df.telemetry.microsoft.com
 rergj0.alphonso.tv
 resolver.gslb.mi-idc.com
@@ -3808,7 +3772,6 @@ ro.nextlgsdp.com
 ro.rdx2.nextlgsdp.com
 romeccs.microsoft.com
 router.tracking.miui.com
-routing.egs.samsungallstore.com
 rqzfsgj4.alphonso.tv
 rrmunf5.alphonso.tv
 rs-ad-lgsmartad-com.aws-prd.net
@@ -4017,7 +3980,6 @@ samsungads.adsmeasurement.com
 samsungads.com
 samsungafrica.demdex.net
 samsungafrica.tt.omtrdc.net
-samsungallstore.com
 samsungau.api.useinsider.com
 samsungau.demdex.net
 samsungbenelux.tt.omtrdc.net
@@ -4094,7 +4056,6 @@ samsunguk.api.useinsider.com
 samsungus.tt.omtrdc.net
 samsungusa.api.useinsider.com
 samsungvn.api.useinsider.com
-sandbox.activity.browser.intl.miui.com
 sandbox.xmpush.xiaomi.com
 sas.samsungcloudsolution.com
 sb.nextlgsdp.com
@@ -4132,7 +4093,6 @@ se.ad.lgsmartad.com
 se.info.lgsmartad.com
 se.lgsmartad.com
 se.nextlgsdp.com
-se.rdx2.lgtvsdp.com
 se.rdx2.nextlgsdp.com
 se.tv.global.mi.com
 seao.business.samsung.com
@@ -4140,7 +4100,6 @@ search.miui.com
 searchads.apple.com
 searchads.apple.com.edgesuite.net
 searchads.lb-apple.com.akadns.net
-sec-cdn.static.intl.xiaomi.net
 sec-cdn.static.xiaomi.net
 sec.resource.xiaomi.net
 secode2.hd.xiaomi.com
@@ -4154,10 +4113,8 @@ securemetrics.v.aaplimg.com
 securemvt.apple.com
 securemvt.v.aaplimg.com
 security.browser.miui.com
-sentry.be.xiaomi.com
 sentry.pay.xiaomi.com
 sentry.pt.xiaomi.com
-sentry.sec.miui.com
 server-mercury-eu.prod.lgads.tv
 server-mercury-eu.staging.lgads.tv
 service.minerva.devices.a2z.com
@@ -4259,27 +4216,22 @@ sponsored-ads-eu.jobs.amazon.co.za
 sponsored-ads-euc-1.amazon-adsystem.com
 sponsored-ads-fe.amazon-adsystem.com
 sponsored-ads-na.amazon-adsystem.com
-sponsored-ads.amazon.ae
 sponsored-ads.amazon.ca
 sponsored-ads.amazon.co.jp
 sponsored-ads.amazon.co.uk
-sponsored-ads.amazon.co.za
 sponsored-ads.amazon.com
 sponsored-ads.amazon.com.au
 sponsored-ads.amazon.com.br
 sponsored-ads.amazon.com.mx
-sponsored-ads.amazon.com.tr
-sponsored-ads.amazon.de
-sponsored-ads.amazon.eg
 sponsored-ads.amazon.es
 sponsored-ads.amazon.fr
 sponsored-ads.amazon.in
 sponsored-ads.amazon.it
-sponsored-ads.amazon.sa
 sponsored-ads.amazon.sg
 spp.bid-na.ads-beta.aps.amazon-adsystem.com
 spp.bid-na.ads-gamma.aps.amazon-adsystem.com
 spp.bid-na.ads.aps.amazon-adsystem.com
+spp.event-eu.ads.aps.amazon-adsystem.com
 spp.event-na.ads-beta.aps.amazon-adsystem.com
 spp.event-na.ads-gamma.aps.amazon-adsystem.com
 spp.event-na.ads.aps.amazon-adsystem.com
@@ -4310,18 +4262,14 @@ sspapi-prd.samsungrs.com
 ssw.live.com
 st.amazon-adsystem.com
 st.nextlgsdp.com
-staging-analyze.pt.xiaomi.com
 staging-bks.ad.xiaomi.com
 staging-diagnosis.ad.xiaomi.com
 staging-global-ssp.ad.xiaomi.com
 staging.admin.e.mi.com
 staging.adv.sec.miui.com
 staging.api.miui.security.xiaomi.com
-staging.api.zhuti.n.xiaomi.com
-staging.appapi.n.xiaomi.com
-staging.hk.mibi.xiaomi.com
 staging.market.n.xiaomi.com
-staging.stat.pt.xiaomi.com
+staging.mibi.xiaomi.com
 standard-1.eu-south-2.prod.adserver.pubtech.amazon.dev
 start.digitaltext.rtl.de
 stat.miui.com
@@ -4345,11 +4293,11 @@ strategicpub.eu-west.aps.axp.amazon-adsystem.com
 strategicpub.us-east.aps.axp.amazon-adsystem.com
 strategicpub.us-west.aps.axp.amazon-adsystem.com
 stream.snssdk.com
-streamback.ff.avast.sec.miui.com
 stv.bid-eu.ads.aps.amazon-adsystem.com
 stv.bid-na.ads-beta.aps.amazon-adsystem.com
 stv.bid-na.ads-gamma.aps.amazon-adsystem.com
 stv.bid-na.ads.aps.amazon-adsystem.com
+stv.event-eu.ads.aps.amazon-adsystem.com
 stv.event-na.ads-beta.aps.amazon-adsystem.com
 stv.event-na.ads-gamma.aps.amazon-adsystem.com
 stv.event-na.ads.aps.amazon-adsystem.com
@@ -4424,7 +4372,6 @@ test-tn.alphonso.tv
 test.activity.windows.com
 test.ad.intl.xiaomi.com
 test.ad.xiaomi.com
-test.admin.xmpush.xiaomi.com
 test.samsungrm.net
 test4.useast.rtb.axp.amazon-adsystem.com
 testit.miui.com
@@ -4449,17 +4396,7 @@ thm.market.xiaomi.com
 time.video.ptqy.gitv.tv
 tj-rdx2-lgtvsdp-com.aws-prd.net
 tj.nextlgsdp.com
-tj1-new.scf.pt.xiaomi.com
-tj1.master.pt.xiaomi.com
-tj1.payment.pt.xiaomi.com
-tj1.scf.pt.xiaomi.com
-tj1.staging.ins.pt.xiaomi.com
-tj1.staging.mibi.xiaomi.com
-tj1.staging.mifi.pt.xiaomi.com
-tj1.staging.nfcpay.xiaomi.com
-tj1.staging.pay.xiaomi.com
 tj1.stagingouter.pay.xiaomi.com
-tj1.test.pay.xiaomi.com
 tk-beta.amazon-adsystem.com
 tk-eu.amazon-adsystem.com
 tk-gamma.amazon-adsystem.com
@@ -4769,9 +4706,6 @@ tkacr599.alphonso.tv
 tkacr600.alphonso.tv
 tkacr601.alphonso.tv
 tkacr602.alphonso.tv
-tkacr603.alphonso.tv
-tkacr604.alphonso.tv
-tkacr605.alphonso.tv
 tkacr606.alphonso.tv
 tkacr607.alphonso.tv
 tkacr608.alphonso.tv
@@ -4942,7 +4876,6 @@ tkacr773.alphonso.tv
 tkacr774.alphonso.tv
 tkacr775.alphonso.tv
 tkacr776.alphonso.tv
-tkacr777.alphonso.tv
 tkacr778.alphonso.tv
 tkacr779.alphonso.tv
 tkacr780.alphonso.tv
@@ -5092,7 +5025,6 @@ ua.ad.lgsmartad.com
 ua.info.lgsmartad.com
 ua.lgsmartad.com
 ua.nextlgsdp.com
-ua.rdx2.lgtvsdp.com
 ua.tv.global.mi.com
 uba.huaweicloud.com
 ubacollect-drcn.cloud.dbankcloud.cn
@@ -5113,7 +5045,6 @@ ugiys71.alphonso.tv
 ujdcipvr0.alphonso.tv
 ujuyhix2.alphonso.tv
 ujzkkj8.alphonso.tv
-uk-ad-inserter.alphonso.tv
 uks.b.prd.ags.trafficmanager.net
 ulahboe0.alphonso.tv
 um.nextlgsdp.com
@@ -5358,6 +5289,7 @@ weather-analytics-events.apple.com
 web-banner.ads.aps.amazon-adsystem.com
 web-cf-event-cell7001.ads.aps.amazon-adsystem.com
 web-cf-event-cell7002.ads.aps.amazon-adsystem.com
+web-cf-event-cell7011.ads.aps.amazon-adsystem.com
 web-cf-event-cell8001.ads.aps.amazon-adsystem.com
 web-cf-event-cell8002.ads.aps.amazon-adsystem.com
 web-cf-event-cell8003.ads.aps.amazon-adsystem.com
@@ -5435,7 +5367,6 @@ www.miui.net
 www.qmds-dev-samsung.com
 www.samsungacr.com
 www.samsungads.com
-www.samsungallstore.com
 www.samsungotn.net
 www.samsungr.com
 www.samsungrm.com
@@ -5499,6 +5430,7 @@ xxnddqoplr5.alphonso.tv
 xxpaz5.alphonso.tv
 yalcvrn0.alphonso.tv
 ybskbpp84.alphonso.tv
+yceagcjh37.alphonso.tv
 ycqniap3.alphonso.tv
 ycveqoogp09.alphonso.tv
 ye-ad-lgsmartad-com.aws-prd.net
