@@ -14825,7 +14825,6 @@
 84133stage-addvbux.net.daraz.com
 84133stage-damxx.net.daraz.com
 84133stage-stagingwww.ysr.net.daraz.com
-842359050480299.mateti.net
 842359050480299.wt-eu02.net
 844fa85c01ff2679402a5-0ei-u7c2b96df-c133-s1507033997-i95143f0d.net.daraz.com
 8451.com
@@ -23471,7 +23470,6 @@ adbuyer.com
 adbuyer3.lycos.com
 adc-js.nine.com.au
 adc-srv.net
-adc.xxxlshop.de
 adc3-launch.adcolony.com
 adcalls.nl
 adcash.com
@@ -73790,6 +73788,7 @@ cgsisl.owllabs.com
 cgsou.westgateresorts.com
 cgvzp.gethommey.com
 cgw40.1.net.daraz.com
+cgwa.gamned.com
 cgwebmetrics.capgroup.com
 cgwmlx.storesalute.com
 ch-2.net.daraz.com
@@ -76345,6 +76344,7 @@ ciagendaco-capwap-apiagendaerverler.net.daraz.com
 ciaju.replacements.com
 ciam.amerigaspropanelp.tt.omtrdc.net
 ciamarella.net.daraz.com
+ciao.eataly.com
 ciaocom.122.2o7.net
 ciaoshopcouk.122.2o7.net
 ciaoshopit.122.2o7.net
@@ -82944,7 +82944,6 @@ compare.easyviaggio.com
 compare.easyviajar.com
 compare.flightmapper.net
 compare.flightsfrom.com
-compare.jetcost.com
 compare.mapcarta.com
 compare.meteoservice.ru
 compare.petitfute.com
@@ -141430,7 +141429,6 @@ fw-lists.cs-utils-rtr.net.daraz.com
 fw-loadbalancer.allseason.net.daraz.com
 fw-lon-centro-s3a06-1.net.daraz.com
 fw-ns.edashboardvision.net.daraz.com
-fw-par.criteo.com
 fw-portal.partner.net.daraz.com
 fw-pre-ai.allseason.net.daraz.com
 fw-pre-pull-alt1.allseason.net.daraz.com
@@ -151198,7 +151196,6 @@ go.campus.edu
 go.canadalifecentre.ca
 go.candlewoodpartners.com
 go.capgeminigroup.com
-go.capital.org
 go.capitolservices.com
 go.captivate.com
 go.capture2.com
@@ -151916,6 +151913,7 @@ go.milanlaser.com
 go.milestek.com
 go.millwardbrown.com
 go.mindfi.co
+go.mineraltree.com
 go.miro-kredit.ch
 go.missionbio.com
 go.mitchell1.com
@@ -170269,6 +170267,7 @@ in-ftd-282.sg1.vip.prod.criteo.com
 in-ftd-282.us5.vip.prod.criteo.com
 in-ftd-298.fr3.vip.prod.criteo.com
 in-ftd-298.nl3.vip.prod.criteo.com
+in-ftd-298.us5.vip.prod.criteo.com
 in-ftd-317.da1.vip.prod.criteo.com
 in-ftd-317.fr3.vip.prod.criteo.com
 in-ftd-317.jp2.vip.prod.criteo.com
@@ -186402,7 +186401,6 @@ la.labify.pl
 la.lojaaltaperformance.com
 la18o1.i1izo1.xyz
 la2.vnecdn.net
-la7-italia01.webtrekk.net
 lab-0-spring2-car21-web-wwww0node-okta-00d300000000t6beau.0-01-lib-oa-1-cf23region.net.daraz.com
 lab-autudirectn.net.daraz.com
 lab-autumn.lb-csr44.net.daraz.com.net.daraz.com
@@ -211766,6 +211764,7 @@ location.squarespace.com
 location.syn-api.com
 location.truevaultcdn.com
 location.wynk.in
+locationdevoiture01.wt-eu02.net
 locationhistory-pa.googleapis.com
 locationhistoryaggregates-pa.googleapis.com
 locationhistoryplacedetails-pa.googleapis.com
@@ -251849,6 +251848,7 @@ news.crmtechnologies.com
 news.dailyreporter.com
 news.dbschenker.com
 news.djcoregon.com
+news.eataly.net
 news.eoonew.com
 news.equipbaie.com
 news.expoprotection.com
@@ -269417,6 +269417,7 @@ ob230.aoscufe.com
 ob231.aoscufe.com
 ob232.aoscufe.com
 ob233.aoscufe.com
+ob234.aoscufe.com
 ob235.aoscufe.com
 ob236.aoscufe.com
 ob237.aoscufe.com
@@ -269518,6 +269519,7 @@ ob91.aoscufe.com
 ob92.aoscufe.com
 ob93.aoscufe.com
 ob94.aoscufe.com
+ob95.aoscufe.com
 ob96.aoscufe.com
 ob97.aoscufe.com
 ob98.aoscufe.com
@@ -269600,7 +269602,6 @@ obm13.aosag.net
 obm13.aoscufe.com
 obm130.aoscufe.com
 obm131.aoscufe.com
-obm132.aoscufe.com
 obm133.aoscufe.com
 obm134.aoscufe.com
 obm135.aoscufe.com
@@ -288707,7 +288708,6 @@ pp-co02.sg1.as.criteo.net
 pp-co02.us5.us.criteo.net
 pp-re01.jp2.as.criteo.net
 pp-re01.sg1.as.criteo.net
-pp-re02.jp2.as.criteo.net
 pp-re02.sg1.as.criteo.net
 pp-stats.up.railway.app
 pp-ta01.jp2.as.criteo.net
@@ -302492,6 +302492,7 @@ s3r.zerkalo.io
 s3rrn6rle1q0f5em.authenticate.net.daraz.com
 s3rrn6rle1q0f5em.net.daraz.com
 s3xified.com
+s4.centrumparkeren.nl
 s4.parkeren-amsterdam.com
 s4.parkeren-denbosch.nl
 s4.parkeren-denhaag.nl
@@ -304285,7 +304286,6 @@ sbkpo.clarks.com
 sbkpyq.taglivros.com
 sbm.eulerian.net
 sbm01.eulerian.net
-sbm02.eulerian.net
 sbm03.eulerian.net
 sbm04.eulerian.net
 sbmwgj.vidaxl.hu
@@ -326990,6 +326990,7 @@ smtp.mardelplata.bluehornet.com
 smtp.mardin.bluehornet.com
 smtp.marfa.bluehornet.com
 smtp.maribor.bluehornet.com
+smtp.marietta.bluehornet.com
 smtp.marina.bluehornet.com
 smtp.marion.bluehornet.com
 smtp.mariposa.bluehornet.com
@@ -327013,7 +327014,6 @@ smtp.massena.bluehornet.com
 smtp.masset.bluehornet.com
 smtp.matagami.bluehornet.com
 smtp.matam.bluehornet.com
-smtp.matamoros.bluehornet.com
 smtp.matane.bluehornet.com
 smtp.maxchessis.bluehornet.com
 smtp.maxton.bluehornet.com
@@ -327236,6 +327236,7 @@ smtp.norilsk.bluehornet.com
 smtp.northbend.bluehornet.com
 smtp.northmyrtlebeach.bluehornet.com
 smtp.northplatte.bluehornet.com
+smtp.norton.bluehornet.com
 smtp.norwayhouse.bluehornet.com
 smtp.norwich.bluehornet.com
 smtp.norwood.bluehornet.com
@@ -327753,7 +327754,6 @@ smtp.westminster.bluehornet.com
 smtp.westpalmbeach.bluehornet.com
 smtp.westpoint.bluehornet.com
 smtp.westport.bluehornet.com
-smtp.westwyalong.bluehornet.com
 smtp.westyorkshire.bluehornet.com
 smtp.wheatland.bluehornet.com
 smtp.wheeling.bluehornet.com
@@ -412584,6 +412584,7 @@ www2.360visualizer.com
 www2.68travel.com
 www2.6fusion.com
 www2.a-counter.kiev.ua
+www2.accedo.tv
 www2.acclivet.com
 www2.acsvalves.com
 www2.acuitybrands.com
