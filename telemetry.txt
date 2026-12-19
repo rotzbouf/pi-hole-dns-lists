@@ -461,7 +461,6 @@ aes.ap-southeast.3px.axp.amazon-adsystem.com
 aes.eu-central.3px.axp.amazon-adsystem.com
 aes.eu-south.ono.axp.amazon-adsystem.com
 aes.eu-west.3px.axp.amazon-adsystem.com
-aes.eu-west.live-events.ono.axp.amazon-adsystem.com
 aes.eu-west.ono.axp.amazon-adsystem.com
 aes.fe.ono.axp.amazon-adsystem.com
 aes.us-east.3px.axp.amazon-adsystem.com
@@ -754,7 +753,6 @@ appstore.ptmi.gitv.tv
 aps.amazon-adsystem.com
 aps.axp.amazon-adsystem.com
 apse.rtb.axp.amazon-adsystem.com
-apts-ue1-pcms.iad.apple.com
 apu.samsungelectronics.com
 aq.nextlgsdp.com
 aqvqsekdpw89.alphonso.tv
@@ -956,8 +954,6 @@ bd-info-lgsmartad-com.aws-prd.net
 bd-rdx2-lgtvsdp-com.aws-prd.net
 bd.ad.lgsmartad.com
 bd.nextlgsdp.com
-bdapi-ads-in.heytapmobile.com
-bdapi-ads-sg.heytapmobile.com
 bdapi-id.ads.heytapmobi.com
 bdapi-id.ads.heytapmobile.com
 bdapi-id.ads.oppomobile.com
@@ -1087,7 +1083,6 @@ bn4sch101123108.wns.windows.com
 bn4sch101123110.wns.windows.com
 bn4sch101123202.wns.windows.com
 bn4sch102110124.wns.windows.com
-bnkis3.alphonso.tv
 bnwhgdi66.alphonso.tv
 bnxrxe0.alphonso.tv
 bo-ad-lgsmartad-com.aws-prd.net
@@ -1441,7 +1436,6 @@ cell7001.iad.stv.bid-na.ads.aps.amazon-adsystem.com
 cell7001.iad.stv.event-na.ads.aps.amazon-adsystem.com
 cell7001.iad.web.bid-na.ads.aps.amazon-adsystem.com
 cell7002.pdx.mobile.bid-na.ads.aps.amazon-adsystem.com
-cell7002.pdx.pg.event-na.ads.aps.amazon-adsystem.com
 cell7002.pdx.spp.bid-na.ads.aps.amazon-adsystem.com
 cell7002.pdx.stv.bid-na.ads.aps.amazon-adsystem.com
 cell7002.pdx.stv.event-na.ads.aps.amazon-adsystem.com
@@ -1747,7 +1741,6 @@ co.ad.lgsmartad.com
 co.info.lgsmartad.com
 co.lgsmartad.com
 co.nextlgsdp.com
-co.rdx2.lgtvsdp.com
 col.mobileads.msn.com
 collect-eu-fy2014.myhomescreen.tv
 collect-eu-fy2015.myhomescreen.tv
@@ -1801,6 +1794,7 @@ confiant.msn.com
 config-overlay-ads-staging.alphonso.tv
 config-overlay-ads.alphonso.tv
 config.aps.amazon-adsystem.com
+config.fp.measure.office.com.homeonair.net
 config.kuyun.com
 config.samsungads.com
 conn1.coloros.com
@@ -2138,7 +2132,6 @@ ee.lgsmartad.com
 ee.nextlgsdp.com
 eekghd98.alphonso.tv
 eeullx6.alphonso.tv
-efovduk59.alphonso.tv
 eg-ad-lgsmartad-com.aws-prd.net
 eg-info-lgsmartad-com.aws-prd.net
 eg-rdx2-lgtvsdp-com.aws-prd.net
@@ -2149,7 +2142,6 @@ eg.nextlgsdp.com
 eg.rdx2.lgtvsdp.com
 eg.rdx2.nextlgsdp.com
 eg.tv.global.mi.com
-egmfuqki23.alphonso.tv
 eh.nextlgsdp.com
 ehg-samsungusa.hitbox.com
 eic.ads.lgtvcommon.com
@@ -2214,7 +2206,6 @@ eu-acr-aws19.alphonso.tv
 eu-acr-aws20.alphonso.tv
 eu-acr-aws21.alphonso.tv
 eu-acr-aws22.alphonso.tv
-eu-acr-aws3.alphonso.tv
 eu-acr-aws4.alphonso.tv
 eu-acr-aws5.alphonso.tv
 eu-acr-aws6.alphonso.tv
@@ -2399,7 +2390,6 @@ eu-pnrt-stsdk.vivoglobal.com
 eu-prov-lb.alphonso.tv
 eu-prt-stsdk.vivoglobal.com
 eu-r-mobile.events.data.microsoft.com
-eu-r-office.events.data.microsoft.com
 eu-r-teams.events.data.microsoft.com
 eu-romsp-unifyconfig.vivoglobal.com
 eu-st-sl.vivoglobal.com
@@ -2497,6 +2487,7 @@ excel-telemetry.wac.trafficmanager.net
 excelonline.nel.measure.office.net
 excelonline.nel.measure.office.net.homeonair.net
 exo.nel.measure.office.net
+exo.nel.measure.office.net.wifi.microdoc.com
 exo.nelsdf.measure.office.net
 experiments.apple.com
 experiments.apple.com.edgekey.net
@@ -2629,6 +2620,7 @@ foxtel-prod-events.digitalsmiths.net
 fp.advertising.microsoft.com
 fp.measure.office.com
 fp.measure.office.com.akamaized.net
+fp.measure.office.com.homeonair.net
 fp.msedge.net
 fpimti4.alphonso.tv
 fqkplwaite01.alphonso.tv
@@ -2990,7 +2982,6 @@ hk.info.lgsmartad.com
 hk.lgsmartad.com
 hk.mibi.xiaomi.com
 hk.nextlgsdp.com
-hk.rdx2.nextlgsdp.com
 hk.tv.global.mi.com
 hk2.settings.data.microsoft.com.akadns.net
 hk2.wns.windows.com
@@ -3162,7 +3153,6 @@ iadcontent.apple.com
 iadmoo.apple.com
 iadsdk.apple.com
 iadsdk.apple.com.akadns.net
-iadsdk.apple.com.edgekey.net
 iadworkbench.apple.com
 ibis.lgappstv.com
 ibniwvetq1.alphonso.tv
@@ -3221,7 +3211,6 @@ ie.ad.lgsmartad.com
 ie.info.lgsmartad.com
 ie.lgsmartad.com
 ie.nextlgsdp.com
-ie.rdx2.lgtvsdp.com
 ie.rdx2.nextlgsdp.com
 ieonline.microsoft.com
 ieonlinews.microsoft.com
@@ -3250,6 +3239,7 @@ il.ad.lgsmartad.com
 il.info.lgsmartad.com
 il.lgsmartad.com
 il.nextlgsdp.com
+il.rdx2.lgtvsdp.com
 il.rdx2.nextlgsdp.com
 ilopjbzx68.alphonso.tv
 iluvtsmu17.alphonso.tv
@@ -3396,7 +3386,6 @@ is-rdx2-lgtvsdp-com.aws-prd.net
 is.ad.lgsmartad.com
 is.lgsmartad.com
 is.nextlgsdp.com
-isgruplq83.alphonso.tv
 ism-telemetry.trafficmanager.net
 it-ad-lgsmartad-com.aws-prd.net
 it-info-lgsmartad-com.aws-prd.net
@@ -3413,7 +3402,6 @@ item-tracking.dev.sr.roku.com
 iwwwvsed59.alphonso.tv
 iytopqvcp0.alphonso.tv
 ja7-rdx2-lgtvsdp-com.aws-prd.net
-ja7.rdx2.lgtvsdp.com
 japaneast-0.in.applicationinsights.azure.com
 japaneast-1.in.applicationinsights.azure.com
 japanwest-0.in.applicationinsights.azure.com
@@ -3459,6 +3447,7 @@ jqqqiife69.alphonso.tv
 jrtwcm90.alphonso.tv
 js.cdn.applicationinsights.io
 js.monitor.azure.com
+js.monitor.azure.com.homeonair.net
 js0.cdn.applicationinsights.io
 js0.tst.applicationinsights.io
 js1.cdn.applicationinsights.io
@@ -3936,7 +3925,6 @@ lmhnduqing0.alphonso.tv
 lmlfikv7.alphonso.tv
 ln-ring-fallback.msedge.net
 ln-ring.msedge.net
-location-i18n.tiktok.com
 location-i18n.tiktokv.com
 location-ie.tiktokv.eu
 location-microsoft-com.b-0005.b-msedge.net
@@ -4220,6 +4208,7 @@ m.hk.mibi.xiaomi.com
 m.track.ad.xiaomi.com
 m365cdn.nel.measure.office.net
 m365cdn.nel.measure.office.net.homeonair.net
+m365cdn.nel.measure.office.net.wifi.microdoc.com
 m365cdn.nelsdf.measure.office.net
 ma-ad-lgsmartad-com.aws-prd.net
 ma-info-lgsmartad-com.aws-prd.net
@@ -4430,10 +4419,12 @@ me.nextlgsdp.com
 measure.microsoft.com
 measure.office.com
 measure.office.com.akamaized.net
+measure.office.com.homeonair.net
 measure.office.net
 measure.office.net.edgesuite.net
 measure.office.net.homeonair.net
 measure.office.net.intern.schreinereistumpf.de
+measure.office.net.wifi.microdoc.com
 media.pre.pandora.xiaomi.com
 mediation-gab-normal-sg.capcutapi.com
 mediation-gab-normal-sg.capcutapi.com.edgesuite.net
@@ -4870,6 +4861,7 @@ nel.measure.office.net
 nel.measure.office.net.edgesuite.net
 nel.measure.office.net.homeonair.net
 nel.measure.office.net.intern.schreinereistumpf.de
+nel.measure.office.net.wifi.microdoc.com
 nelsdf.measure.office.net
 nelsdf.measure.office.net.edgesuite.net
 nemo.logs.roku.com
@@ -5958,6 +5950,7 @@ se.ad.lgsmartad.com
 se.info.lgsmartad.com
 se.lgsmartad.com
 se.nextlgsdp.com
+se.rdx2.lgtvsdp.com
 se.rdx2.nextlgsdp.com
 se.tv.global.mi.com
 sea-log-rcv.vansound.com
@@ -6306,7 +6299,6 @@ sz.ad.lgsmartad.com
 sz.nextlgsdp.com
 t-id.ads.heytapmobile.com
 t-in.ads.heytapmobile.com
-t-ring-fallback-s2.msedge.net
 t-ring-fallback.msedge.net
 t-ring-fallbacks1.msedge.net
 t-ring-s2.msedge.net
@@ -6881,6 +6873,7 @@ tkacr773.alphonso.tv
 tkacr774.alphonso.tv
 tkacr775.alphonso.tv
 tkacr776.alphonso.tv
+tkacr777.alphonso.tv
 tkacr778.alphonso.tv
 tkacr779.alphonso.tv
 tkacr780.alphonso.tv
@@ -7054,7 +7047,6 @@ tvboss.pandora.xiaomi.com
 tvepg.pandora.xiaomi.com
 tviwdwyijb98.alphonso.tv
 tvmeta-dynamic.tvinteractive.tv
-tvp-ads-log-staging.samsungads.com
 tvp-ads-log.samsungads.com
 tvp-interactive-ad.samsungads.com
 tvsideviewandroidv2-cfgdst-ore-pro.bda.ndmdhs.com
@@ -7084,6 +7076,7 @@ ua.ad.lgsmartad.com
 ua.info.lgsmartad.com
 ua.lgsmartad.com
 ua.nextlgsdp.com
+ua.rdx2.lgtvsdp.com
 ua.tv.global.mi.com
 uaenorth-0.in.applicationinsights.azure.com
 uapi.ads.heytapmobi.com
@@ -7175,7 +7168,9 @@ uorkoeqrx8.alphonso.tv
 update.avlyun.sec.miui.com
 upgldtmgz08.alphonso.tv
 upgrade.pandora.xiaomi.com
+upload.fp.measure.office.com.homeonair.net
 upload2.fp.measure.office.com.akamaized.net
+upload2.fp.measure.office.com.homeonair.net
 upu.samsungelectronics.com
 ureca.samsungapps.com
 urjuj89.alphonso.tv
@@ -7340,7 +7335,6 @@ vaes-na-preprod.amazon-adsystem.com
 vaes-na.amazon-adsystem.com
 vaes.amazon-adsystem.amazon.com
 vaes.amazon-adsystem.com
-valkxt74.alphonso.tv
 vas-hl-x.snssdk.com
 vbpfpbmodz9.alphonso.tv
 vc-ad-lgsmartad-com.aws-prd.net
