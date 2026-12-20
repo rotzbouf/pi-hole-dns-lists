@@ -843,6 +843,7 @@ at.rdx2.lgtvsdp.com
 at.rdx2.nextlgsdp.com
 at.tv.global.mi.com
 atfe.amazon-adsystem.com
+atlas.nr.mi.com
 atue.amazon-adsystem.com
 atzcxw9.alphonso.tv
 au-ad-lgsmartad-com.aws-prd.net
@@ -2363,6 +2364,7 @@ eu-acr98.alphonso.tv
 eu-acr99.alphonso.tv
 eu-album-api.vivoglobal.com
 eu-api-stsdk.vivoglobal.com
+eu-atlas.nr.mi.com
 eu-bl-server.alphonso.tv
 eu-central-1-1.telemetry.insights.video.a2z.com
 eu-central-1-2.telemetry.insights.video.a2z.com
@@ -3268,6 +3270,7 @@ in-apport-stsdk.vivoglobal.com
 in-apppnrt-stsdk.vivoglobal.com
 in-appprt-stsdk.vivoglobal.com
 in-asimov-leafs-events-data.trafficmanager.net
+in-atlas.nr.mi.com
 in-cfg-stsdk.vivoglobal.com
 in-cota.vivoglobal.com
 in-ctdbonrt-stsdk.vivoglobal.com
@@ -4935,6 +4938,7 @@ noticefile.samsungcloudsolution.com
 np-rdx2-lgtvsdp-com.aws-prd.net
 np.nextlgsdp.com
 nqzwjhj7.alphonso.tv
+nr.mi.com
 nr.nextlgsdp.com
 nsp-logservice-hiview-p01-drru.obs.ru-northwest-2.myhuaweicloud.ru
 nsp-logservice-hiview-p05-dra.obs.ap-southeast-3.myhuaweicloud.com
@@ -5689,6 +5693,7 @@ ru-api.xmpush.global.xiaomi.com
 ru-apponrt-stsdk.vivoglobal.com
 ru-apport-stsdk.vivoglobal.com
 ru-apppnrt-stsdk.vivoglobal.com
+ru-atlas.nr.mi.com
 ru-commonitor-stsdk.vivoglobal.com
 ru-comonrt-stsdk.vivoglobal.com
 ru-comort-stsdk.vivoglobal.com
@@ -6021,6 +6026,7 @@ sf16-telemetry-proxy-oci.tiktokcdn-us.com.edgesuite.net
 sf19-ads-format-sign.tiktokcdn.com
 sfxjgan76.alphonso.tv
 sg-ad-lgsmartad-com.aws-prd.net
+sg-atlas.nr.mi.com
 sg-cfg-stsdk.vivoglobal.com
 sg-info-lgsmartad-com.aws-prd.net
 sg-rdx2-lgtvsdp-com.aws-prd.net
