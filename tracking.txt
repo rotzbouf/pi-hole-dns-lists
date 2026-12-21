@@ -14841,6 +14841,7 @@
 84133stage-addvbux.net.daraz.com
 84133stage-damxx.net.daraz.com
 84133stage-stagingwww.ysr.net.daraz.com
+842359050480299.mateti.net
 842359050480299.wt-eu02.net
 844fa85c01ff2679402a5-0ei-u7c2b96df-c133-s1507033997-i95143f0d.net.daraz.com
 8451.com
@@ -47353,6 +47354,7 @@ assistente.nacaorn.com
 assoc-amazon.com
 assoc-amazon.jp
 assoc-redirect.amazon.com
+associate.foreclosure.com
 associatedcontent.112.2o7.net
 associatednorthcliffedigital.122.2o7.net
 association.locktonaffinity.net
@@ -58016,7 +58018,6 @@ bizielstage-bitchop.net.daraz.com
 bizielstage-ddmix.net.daraz.com
 bizielstaging-javhihi.net.daraz.com
 bizjournals.112.2o7.net
-bizjournals.com.102.112.2o7.net
 bizleads.pl
 bizlink.dinifi.com
 bizlog-gateway.myrealtrip.com
@@ -83048,6 +83049,7 @@ compare.easyviaggio.com
 compare.easyviajar.com
 compare.flightmapper.net
 compare.flightsfrom.com
+compare.jetcost.com
 compare.mapcarta.com
 compare.meteoservice.ru
 compare.petitfute.com
@@ -141872,6 +141874,7 @@ fw-lists.cs-utils-rtr.net.daraz.com
 fw-loadbalancer.allseason.net.daraz.com
 fw-lon-centro-s3a06-1.net.daraz.com
 fw-ns.edashboardvision.net.daraz.com
+fw-par.criteo.com
 fw-portal.partner.net.daraz.com
 fw-pre-ai.allseason.net.daraz.com
 fw-pre-pull-alt1.allseason.net.daraz.com
@@ -151668,6 +151671,7 @@ go.campus.edu
 go.canadalifecentre.ca
 go.candlewoodpartners.com
 go.capgeminigroup.com
+go.capital.org
 go.capitolservices.com
 go.captivate.com
 go.capture2.com
@@ -153075,7 +153079,6 @@ go.you-app.com
 go.your-healthy-days.com
 go.yourhealthyfitnessjourney.com
 go.yourseniorforall.com
-go.yretirement.org
 go.zacksadvantage.com
 go.zackspro.com
 go.zakatpedia.com
@@ -170730,10 +170733,15 @@ in-ftd-248.nl3.vip.prod.criteo.com
 in-ftd-248.sg1.vip.prod.criteo.com
 in-ftd-248.us5.vip.prod.criteo.com
 in-ftd-258.da1.vip.prod.criteo.com
+in-ftd-258.fr3.v4only.vip.prod.criteo.com
 in-ftd-258.fr3.vip.prod.criteo.com
+in-ftd-258.jp2.v4only.vip.prod.criteo.com
 in-ftd-258.jp2.vip.prod.criteo.com
+in-ftd-258.nl3.v4only.vip.prod.criteo.com
 in-ftd-258.nl3.vip.prod.criteo.com
+in-ftd-258.sg1.v4only.vip.prod.criteo.com
 in-ftd-258.sg1.vip.prod.criteo.com
+in-ftd-258.us5.v4only.vip.prod.criteo.com
 in-ftd-258.us5.vip.prod.criteo.com
 in-ftd-269.da1.v4only.vip.prod.criteo.com
 in-ftd-269.da1.vip.prod.criteo.com
@@ -170812,11 +170820,16 @@ in-ftd-706.da1.vip.prod.criteo.com
 in-ftd-706.jp2.vip.prod.criteo.com
 in-ftd-706.nl3.vip.prod.criteo.com
 in-ftd-706.us5.vip.prod.criteo.com
+in-ftd-707.da1.v4only.vip.prod.criteo.com
 in-ftd-707.da1.vip.prod.criteo.com
+in-ftd-707.fr3.v4only.vip.prod.criteo.com
 in-ftd-707.fr3.vip.prod.criteo.com
+in-ftd-707.jp2.v4only.vip.prod.criteo.com
 in-ftd-707.jp2.vip.prod.criteo.com
+in-ftd-707.nl3.v4only.vip.prod.criteo.com
 in-ftd-707.nl3.vip.prod.criteo.com
 in-ftd-707.sg1.vip.prod.criteo.com
+in-ftd-707.us5.v4only.vip.prod.criteo.com
 in-ftd-707.us5.vip.prod.criteo.com
 in-ftd-730.fr3.vip.prod.criteo.com
 in-ftd-90.da1.vip.prod.criteo.com
@@ -186985,6 +186998,7 @@ la.labify.pl
 la.lojaaltaperformance.com
 la18o1.i1izo1.xyz
 la2.vnecdn.net
+la7-italia01.webtrekk.net
 lab-0-spring2-car21-web-wwww0node-okta-00d300000000t6beau.0-01-lib-oa-1-cf23region.net.daraz.com
 lab-autudirectn.net.daraz.com
 lab-autumn.lb-csr44.net.daraz.com.net.daraz.com
@@ -270512,6 +270526,7 @@ obm13.aosag.net
 obm13.aoscufe.com
 obm130.aoscufe.com
 obm131.aoscufe.com
+obm132.aoscufe.com
 obm133.aoscufe.com
 obm134.aoscufe.com
 obm135.aoscufe.com
@@ -270790,7 +270805,6 @@ obm8.aosag.net
 obm8.aoscufe.com
 obm80.aoscufe.com
 obm81.aoscufe.com
-obm82.aoscufe.com
 obm83.aoscufe.com
 obm84.aoscufe.com
 obm85.aoscufe.com
@@ -271004,7 +271018,6 @@ obmmx39.aoscufe.com
 obmmx4.aoscufe.com
 obmmx40.aoscufe.com
 obmmx41.aoscufe.com
-obmmx42.aoscufe.com
 obmmx43.aoscufe.com
 obmmx44.aoscufe.com
 obmmx45.aoscufe.com
@@ -289739,18 +289752,14 @@ pp-co01.jp2.as.criteo.net
 pp-co01.nl3.eu.criteo.net
 pp-co01.sg1.as.criteo.net
 pp-co01.us5.us.criteo.net
-pp-co02.da1.us.criteo.net
 pp-co02.fr3.eu.criteo.net
-pp-co02.jp2.as.criteo.net
 pp-co02.nl3.eu.criteo.net
 pp-co02.sg1.as.criteo.net
 pp-co02.us5.us.criteo.net
-pp-re01.jp2.as.criteo.net
 pp-re01.sg1.as.criteo.net
 pp-re02.sg1.as.criteo.net
 pp-stats.up.railway.app
 pp-ta01.jp2.as.criteo.net
-pp-ta01.sg1.as.criteo.net
 pp-ta02.jp2.as.criteo.net
 pp-ta02.sg1.as.criteo.net
 pp-za01.da1.us.criteo.net
@@ -298153,6 +298162,7 @@ refer.tatcha.com
 refer.taxact.com
 refer.thecompanystore.com
 refer.udemy.com
+refer.wine.com
 refer.wordpress.com
 refer.xero.com
 refer.yotoplay.com
@@ -328248,6 +328258,7 @@ smtp.massena.bluehornet.com
 smtp.masset.bluehornet.com
 smtp.matagami.bluehornet.com
 smtp.matam.bluehornet.com
+smtp.matamoros.bluehornet.com
 smtp.matane.bluehornet.com
 smtp.maxchessis.bluehornet.com
 smtp.maxton.bluehornet.com
@@ -328989,6 +329000,7 @@ smtp.westminster.bluehornet.com
 smtp.westpalmbeach.bluehornet.com
 smtp.westpoint.bluehornet.com
 smtp.westport.bluehornet.com
+smtp.westwyalong.bluehornet.com
 smtp.westyorkshire.bluehornet.com
 smtp.wheatland.bluehornet.com
 smtp.wheeling.bluehornet.com
