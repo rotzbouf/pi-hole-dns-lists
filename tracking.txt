@@ -33691,6 +33691,7 @@ analytics.forgegenius.com
 analytics.forgottenheritage.eu
 analytics.forkful.app
 analytics.formaciondigital.education
+analytics.formassembly.com
 analytics.formfunfunction.com
 analytics.forms.app
 analytics.formstack.com
@@ -43421,6 +43422,7 @@ api.darienseguros.com.br
 api.darlansousa.com
 api.dashboxdogestor.com.br
 api.dasports.com.br
+api.data.pt.mcclatchy.com
 api.datasteam.io
 api.datinghelp.dk
 api.datingxperten.de
@@ -48750,6 +48752,7 @@ automotive.autodeskcommunications.com
 automotive.balluff.com
 autonavi.com
 autonomous-analytics-qffztaoryq-uc.a.run.app
+autoooze.com
 autoowns.com
 autopilothq.com
 autoretain.com
@@ -82172,6 +82175,7 @@ collect.clogauoutlet.co.uk
 collect.cloudsponge.com
 collect.commerce.godaddy.com
 collect.cottona.com
+collect.daangn.com
 collect.damaigtm.com
 collect.damaiwizard.com
 collect.dancovershop.com
@@ -92659,6 +92663,7 @@ d138-207.tt.omtrdc.net
 d13962b416a95c29456727e6be73daec.eu-central-1.mboxedge1.tt-qe5.omtrdc.net
 d140-182.tt.omtrdc.net
 d1404a2026h1554.rmn.log.br
+d142xaskhyz56v.cloudfront.net
 d14pdm1b7fi5kh.cloudfront.net
 d15082025.jweletricas.com.br
 d1564fddzjmdj5.cloudfront.net
@@ -133150,6 +133155,7 @@ exhibition.edm.globalsources.com
 exhibitsneeze.com
 eximius.epoise.com
 existholistic.com
+existingwell.com
 exit-x.net
 exit76.com
 exitachieve.myre.io
@@ -133836,6 +133842,7 @@ extranet.mboxedge1.tt-qe-ci1.omtrdc.net
 extranet.mgmt.partner.net.daraz.com
 extras.galaxygate.net
 extras.habitpocket.io
+extrataco.com
 extrawatch.com
 extreme-dm.com
 extreme-ip-lookup.com
@@ -136143,6 +136150,7 @@ fibvg.mathishome.com
 fico.com
 fico.net
 ficoanalyticcloud.com
+fictioncoop.com
 fidelity-media.com
 fidelity.activate.ensighten.com
 fidelityinternationa.tt.omtrdc.net
@@ -137791,6 +137799,7 @@ finance.net.daraz.com
 finance.stockwire.de
 financecategories.com
 financefear.com
+financegrab.com
 financepunch.com
 financialeducation-info.uchicago.edu
 financialforce.com
@@ -138771,6 +138780,7 @@ flyingfish.yieldscan.app
 flyingmag.com.122.2o7.net
 flymetlib.net.daraz.com
 flymoto.net.daraz.com
+flyrighttees.com
 flyscan-prod0.net.daraz.com
 flyspy.co
 flystranger.com
@@ -138923,6 +138933,7 @@ focus.biggsuccess.com
 focus.elaborate.net.daraz.com
 focus.exampleconfig.com
 focus.met.vgwort.de
+focusedrider.com
 focusfitwear.com
 focusmatic.com
 focusonkidsonline.net.daraz.com
@@ -139387,6 +139398,7 @@ forpcid6.actonsoftware.com
 fortbeach.com
 forter.com
 forthea.com
+forthsocial.com
 fortinet.tt.omtrdc.net
 fortis.hb.omtrdc.net
 fortisbank01.webtrekk.net
@@ -140428,6 +140440,7 @@ friendlyanalytics.io
 friendlyautomate.co
 friendlycrayon.com
 friendlyfold.com
+friendlylook.com
 friends.hyll.com
 friendshipmale.com
 friendsinsites.com
@@ -140435,6 +140448,7 @@ friendwool.com
 fries.urbanhunt.be
 frightenedpotato.com
 frihcl.jothencosmetics.com
+friskyfever.com
 fritq.thatasset.com
 friwft.vox.pl
 frk8sntpage-partner.net.daraz.com
@@ -141622,6 +141636,7 @@ fullfeel.io
 fullnode.accountalpha-s3-chef-status-stagingdefaultproduction.tt-stage3.omtrdc.net
 fullnode.net.daraz.com
 fullpage1.net.daraz.com
+fullpeek.com
 fullres.com
 fullres.net
 fullrestore.net
@@ -141652,8 +141667,10 @@ functionalcrown.com
 functionalfeather.com
 fund.www1.0-132.net.daraz.com
 fundaciongruposocial.tt.omtrdc.net
+fundguidebook.com
 fundraising.centuryresources.com
 fundraising.vogelschutz-komitee.de
+fundsrevealed.com
 fungetbag.info
 funil.webjasper.com.br
 funklicks.com
@@ -141676,6 +141693,7 @@ funny.grupomontalvao.com.br
 funny.shopvalley.fr
 funnyairplane.com
 funnycast.net.daraz.com
+funnyhobby.com
 funoverbored.com
 funoverflow.com
 funpageexchange.com
@@ -143796,6 +143814,7 @@ gartenhaus.tmvplay.net.daraz.com
 gartenhausstage-addvbux.net.daraz.com
 gartenhausstaging-moviesmobile.net.daraz.com
 gartenstrasse.net.daraz.com
+garterbox.com
 garth.townhall.com
 garvum.julesb.co.uk
 gary.altsuperstore.com
@@ -151013,6 +151032,7 @@ globalfilefreya.ns.emailvision.net.daraz.com
 globalforestatlasm-mywfmindia.ext.net.daraz.com
 globalgetter.csr41.net.daraz.com
 globalgitlabr-es-1.ns.emailvision.net.daraz.com
+globalgloss.com
 globalgridsystems.com
 globalguerrillas.net.daraz.com
 globalgw-applicationss-utils-rtr.net.daraz.com
@@ -212997,6 +213017,8 @@ log.schroetersa.ch
 log.seekda.com
 log.seemsleg.it
 log.shangyexinzhi.com
+log.shortbread.analytics.console.aws.a2z.com
+log.shortbread.console.api.aws
 log.showmax.com
 log.shuidichou.com
 log.sina.cn
@@ -214112,6 +214134,7 @@ ls-dp.or.thelotter.us
 ls.ad.lgsmartad.com
 ls.advisaonline.com.br
 ls.chatid.com
+ls.dycdn.net
 ls.hormi.app
 ls.luxeshineprofessional.co.nz
 ls.webkom.dev
@@ -218138,6 +218161,7 @@ manlitics.com
 mannhummel.tt.omtrdc.net
 manpower.122.2o7.net
 manrm.greencompassglobal.com
+mansempire.com
 manta.dolphin.study
 mantamo.augenaufmedienanalyse.de
 mantaray.africa
@@ -252962,6 +252986,7 @@ nextcloud.eulerian.net
 nextcontent.a2hosted.com
 nextdocs.com
 nextdocsonline.com
+nextfemale.com
 nextgencounter.com
 nextgenstats.com
 nextjscms-sgtm-staging.1800gotjunk.com
@@ -289619,6 +289644,7 @@ pos.lenderhomepagecdn.com
 posfae2.alphonso.tv
 posgrados-unisabana-edu-co-1207474081.p04.elqsandbox.com
 posgrados.unisabana.edu.co
+poshtubs.com
 positiva.limpacrm.com.br
 positiveadv.com
 possessedcrackinghart.com
@@ -290819,6 +290845,7 @@ privet.kvyverse.com
 privftp.apple.com
 privy.com
 privymktg.com
+privyrecords.com
 priyanshu.ekalsutra.com
 prjjk.braincare-usa.com
 prk-88-nodethe.top
@@ -297627,6 +297654,7 @@ reddadd.net
 redditstream.arborapps.io
 reddwarf.till-sanders.de
 rede.lgldelivery.com.br
+redefinethe.net
 redenvelope.mboxedge37-02.tt.omtrdc.net
 redevents-bigdata.redefine.pl
 redexecs.com
@@ -301034,6 +301062,7 @@ roteirospravoce.net.daraz.com
 roterfaden.naehmaschinen.com
 roterfaden.naehwelt-flach.de
 rotorooterinc.tt.omtrdc.net
+rotproof.com
 rottenray.com
 rotunda.ncsl.org
 rouf.shadowshowdown.com
@@ -306004,6 +306033,7 @@ screechingfurniture.com
 screechingslip.com
 screechingstocking.com
 screechingstove.com
+screenandhire.com
 screenmasteraudio.net.daraz.com
 screenphotos.com
 screenshot.best
@@ -318469,6 +318499,7 @@ showmyip.com.ar
 showmyip.gr
 showmyipaddress.com
 showmyipaddress.eu
+showntour.com
 showpublicip.com
 showsteel.com
 showstranger.com
@@ -329165,6 +329196,7 @@ sn9trk.com
 sna-consult.com
 snack.foodboom.ua
 snackly.co
+snackmittens.com
 snacksalive.com
 snacktoken.com
 snagajob.122.2o7.net
@@ -330901,6 +330933,7 @@ spicesonwheels.com
 spicevikings.com
 spicy.timeflic.com
 spicyframes.com
+spicyprints.com
 spider.af
 spider.capricciocolumbus.org
 spider.hoomie.online
@@ -367193,6 +367226,7 @@ summerbellsouth.northamerica.net.daraz.com
 summerhamster.com
 summerkube-partner.net.daraz.com
 summerobject.com
+summerroofer.com
 summertwtelecom.azure.net.daraz.com
 summit.edm.globalsources.com
 summitbusinessmedia.112.2o7.net
@@ -376044,6 +376078,7 @@ themeanestmom.net.daraz.com
 themebuster.trainingcsr41bucketns2.net.daraz.com
 themegoats.com
 themepicker.com
+themerun.com
 themexdeco.net
 themexpert.net.daraz.com
 themis-mosaic.net.daraz.com
@@ -378576,6 +378611,8 @@ tools.receivecorp.com
 tools.ricoh.co.uk
 tools.ricoh.de
 tools.rottne.com
+tools.shortbread.analytics.console.aws.a2z.com
+tools.shortbread.panorama.console.api.aws
 tools.van.amersports.tt.omtrdc.net
 tools.velpa.pl
 tools.wo-capital.de
@@ -400313,6 +400350,7 @@ voicevideoports2.net.daraz.com
 voicewinds.com
 void.elseweb.net
 voidanalytics.com
+voidcolor.com
 voidgoo.com
 voigt-ashford-wa.net.daraz.com
 voip-01-car21-web-wwww11node-webapp.net.daraz.com
@@ -406827,6 +406865,7 @@ worker.zample.com
 workforcetrends.advancedtech.com
 workfront.tt.omtrdc.net
 workhorsefunds.com
+workingeagle.com
 workkubernetesr-oa-2.net.daraz.com
 worklife.admin-silver-cicd.tt-qe5.omtrdc.net
 worklinkstage-stage.sattadon0001.net.daraz.com

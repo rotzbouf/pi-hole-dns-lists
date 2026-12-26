@@ -489,7 +489,6 @@ ai.nextlgsdp.com
 aic-gfts.nextlgsdp.com
 aic-ngfts.lge.com
 aic.ads.lgtvcommon.com
-aic.api.adts.lgtvcommon.com
 aic.cdpbeacon.lgtvcommon.com
 aic.cdpbeacon2.lgtvcommon.com
 aic.cdpsvc.lgtvcommon.com
@@ -830,7 +829,6 @@ assoc-msdk-cn.amazon-adsystem.com
 assoc-msdk-eu.amazon-adsystem.com
 assoc-msdk-us.amazon-adsystem.com
 at-ad-lgsmartad-com.aws-prd.net
-at-beta.amazon-adsystem.com
 at-gamma-us-east.amazon-adsystem.com
 at-info-lgsmartad-com.aws-prd.net
 at-rdx2-lgtvsdp-com.aws-prd.net
@@ -1437,13 +1435,13 @@ cell7001.iad.stv.bid-na.ads.aps.amazon-adsystem.com
 cell7001.iad.stv.event-na.ads.aps.amazon-adsystem.com
 cell7001.iad.web.bid-na.ads.aps.amazon-adsystem.com
 cell7002.pdx.mobile.bid-na.ads.aps.amazon-adsystem.com
+cell7002.pdx.mobile.event-na.ads.aps.amazon-adsystem.com
 cell7002.pdx.spp.bid-na.ads.aps.amazon-adsystem.com
 cell7002.pdx.stv.bid-na.ads.aps.amazon-adsystem.com
 cell7002.pdx.stv.event-na.ads.aps.amazon-adsystem.com
 cell7002.pdx.web.bid-na.ads.aps.amazon-adsystem.com
 cell7011.fra.mobile.bid-eu.ads.aps.amazon-adsystem.com
 cell7011.fra.mobile.event-eu.ads.aps.amazon-adsystem.com
-cell7011.fra.spp.event-eu.ads.aps.amazon-adsystem.com
 cell7011.fra.web.bid-eu.ads.aps.amazon-adsystem.com
 cell8001.iad.mobile.bid-na.ads.aps.amazon-adsystem.com
 cell8001.iad.mobile.event-na.ads.aps.amazon-adsystem.com
@@ -1742,6 +1740,7 @@ co.ad.lgsmartad.com
 co.info.lgsmartad.com
 co.lgsmartad.com
 co.nextlgsdp.com
+co.rdx2.lgtvsdp.com
 col.mobileads.msn.com
 collect-eu-fy2014.myhomescreen.tv
 collect-eu-fy2015.myhomescreen.tv
@@ -3195,7 +3194,6 @@ identity-dev.ads.roku.com
 identity.ads.roku.com
 identity.browserapps.amazon.de
 identity.nel.measure.office.net
-identity.nel.measure.office.net.intern.schreinereistumpf.de
 idiagnostics-mdn1.apple.com
 idiagnostics.apple.com
 idiagnostics.apple.com.akadns.net
@@ -4302,7 +4300,6 @@ md-ad-lgsmartad-com.aws-prd.net
 md-info-lgsmartad-com.aws-prd.net
 md.ad.lgsmartad.com
 md.nextlgsdp.com
-mdelxlz4.alphonso.tv
 mdp-appconf-ae.heytapdl.com
 mdp-appconf-af.heytapdl.com
 mdp-appconf-apc.heytapdl.com
@@ -4426,7 +4423,6 @@ measure.office.com.homeonair.net
 measure.office.net
 measure.office.net.edgesuite.net
 measure.office.net.homeonair.net
-measure.office.net.intern.schreinereistumpf.de
 measure.office.net.wifi.microdoc.com
 media.pre.pandora.xiaomi.com
 mediation-gab-normal-sg.capcutapi.com
@@ -4863,7 +4859,6 @@ nebula-collector.huawei.com
 nel.measure.office.net
 nel.measure.office.net.edgesuite.net
 nel.measure.office.net.homeonair.net
-nel.measure.office.net.intern.schreinereistumpf.de
 nel.measure.office.net.wifi.microdoc.com
 nelsdf.measure.office.net
 nelsdf.measure.office.net.edgesuite.net
@@ -4965,7 +4960,6 @@ nz.nextlgsdp.com
 nzbglro8.alphonso.tv
 o.xbox.com
 o2o.api.xiaomi.com
-o365diagtelemetry.trafficmanager.net
 oabvftvdl78.alphonso.tv
 oajdag50.alphonso.tv
 obcwfnkus0.alphonso.tv
@@ -5107,7 +5101,6 @@ ozdookx6.alphonso.tv
 p-hbbtv.superrtl.de
 p.ads.roku.com
 p.ravm.tv
-p.sec.miui.com
 p.www.xiaomi.com
 p16-ad-va.ibyteimg.com
 p16-ad-va.tiktokcdn.com
@@ -5583,7 +5576,6 @@ rtlog16-normal-useast5.tiktokv.us
 rtlog16-normal-useast8.tiktokv.us
 rtlog16-normal-useast8.us.tiktokv.com
 rtlog16-normal-useastred.tiktokv.eu
-rtlog16-normal-useastred.tiktokv.eu.intern.schreinereistumpf.de
 rtlog16-normal-zr-alisg.tiktokv.com
 rtlog16-normal-zr-useast1a.tiktokv.com
 rtlog16-normal-zr.tiktokv.com
@@ -6835,7 +6827,6 @@ tkacr773.alphonso.tv
 tkacr774.alphonso.tv
 tkacr775.alphonso.tv
 tkacr776.alphonso.tv
-tkacr777.alphonso.tv
 tkacr778.alphonso.tv
 tkacr779.alphonso.tv
 tkacr780.alphonso.tv
@@ -7236,8 +7227,6 @@ userdata.dev.sr.roku.com
 userdata.sr.roku.com
 userid.xiaomi.com
 userprofile.push.heytapmobi.com
-usgovarizona-0.in.applicationinsights.azure.us
-usgovtexas-0.in.applicationinsights.azure.us
 usgovvirginia-0.in.applicationinsights.azure.us
 usgovvirginia-1.in.applicationinsights.azure.us
 usgovvirginia-global.in.applicationinsights.azure.us
@@ -7297,6 +7286,7 @@ vaes-na-preprod.amazon-adsystem.com
 vaes-na.amazon-adsystem.com
 vaes.amazon-adsystem.amazon.com
 vaes.amazon-adsystem.com
+valkxt74.alphonso.tv
 vas-hl-x.snssdk.com
 vbpfpbmodz9.alphonso.tv
 vc-ad-lgsmartad-com.aws-prd.net
