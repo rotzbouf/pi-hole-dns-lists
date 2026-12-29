@@ -528,6 +528,7 @@ am.ad.lgsmartad.com
 am.lgsmartad.com
 am.nextlgsdp.com
 amauthprd.samsungcloudsolution.com
+ams-howl.api.intl.miui.com
 an.lgsmartad.com
 analytics-api.samsunghealthcn.com
 analytics-attribution-va.tiktok.com
@@ -659,6 +660,7 @@ api-in.cdo.heytapmobile.com
 api-launcher-em.hismarttv.com
 api-launcher-na.hismarttv.com
 api-mf1.meta.ndmdhs.com
+api-partners.kindred.co
 api-rec.stellar.intl.miui.com
 api.accelerator.intl.miui.com
 api.ad.intl.xiaomi.com
@@ -708,6 +710,7 @@ api.mintbrs.intl.miui.com
 api.miui.security.xiaomi.com
 api.msa.diagnostics.office.com
 api.muc.intl.miui.com
+api.newsfeed.intl.miui.com
 api.runestone.samsung.com
 api.sec.miui.com
 api.setting.intl.miui.com
@@ -2478,6 +2481,7 @@ events.data.trafficmanager.net
 events.miui.com
 events.prod.bugs.firebat.prime-video.amazon.dev
 events.samsungads.com
+events.viuing.io
 eventservice.trafficmanager.net
 ewqwvq9.alphonso.tv
 ex-adreq-asia.vivoglobal.com
@@ -3318,6 +3322,7 @@ in.tv.global.mi.com
 inc-visio-telemetry.officeapps.live.com
 incidents.diagnostics-eudb.office.com
 incidents.diagnostics.office.com
+ind-howl.api.intl.miui.com
 india.miui.com
 inf.miui.com
 inference-app-gateway.eastus2.cloudapp.azure.com
@@ -3466,6 +3471,8 @@ jzbznqbz81.alphonso.tv
 jzzuvzq98.alphonso.tv
 k-ring-fallback.msedge.net
 k-ring.msedge.net
+kaikai-now.eu.cosmose.co
+kaikai-now.sg.cosmose.co
 kalhiwv76.alphonso.tv
 kdzehozc95.alphonso.tv
 ke-ad-lgsmartad-com.aws-prd.net
@@ -4022,6 +4029,7 @@ log.ad.xiaomi.com
 log.byteoversea.com
 log.capcutapi.us
 log.internetat.tv
+log.lscreenc.com
 log.snssdk.com
 log.tiktokv.com
 log.tiktokv.eu
@@ -4518,8 +4526,6 @@ mitv.tracking.india.miui.com
 mitv.tracking.intl.miui.com
 mitv.tracking.miui.com
 mitv.tracking.rus.miui.com
-miui-l7-data-other-c3.pt.miui.com
-miui-l7-data-other.pt.miui.com
 miui.net
 mixer.cupid.ptqy.gitv.tv
 mjrlg36.alphonso.tv
@@ -4680,6 +4686,7 @@ mon32-normal.tiktokv.com
 monbk.tiktokv.com
 monitor.pt.ai.xiaomi.com
 mopezmv99.alphonso.tv
+mos-howl.api.intl.miui.com
 mos-ortb-api.ad.intl.xiaomi.com
 mosapi.ad.intl.xiaomi.com
 mp.nextlgsdp.com
@@ -5991,6 +5998,7 @@ sgee-mcs.byteoversea.com
 sgiqxhet81.alphonso.tv
 sgkbzs18.alphonso.tv
 sgp-api.xmpush.global.xiaomi.com
+sgp-howl.api.intl.miui.com
 sgpapi.ad.intl.xiaomi.com
 sgtus1-excel-telemetry-vip.officeapps.live.com
 sgtus1-powerpoint-telemetry-vip.officeapps.live.com
@@ -6206,6 +6214,7 @@ storedl5f.nearme.com.cn
 strategicpub.eu-west.aps.axp.amazon-adsystem.com
 strategicpub.us-east.aps.axp.amazon-adsystem.com
 strategicpub.us-west.aps.axp.amazon-adsystem.com
+stream.feedcoopapi.com
 stream.snssdk.com
 sts.advertising.microsoft.com
 stsdk.vivoglobal.com
