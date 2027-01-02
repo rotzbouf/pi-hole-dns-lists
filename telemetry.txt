@@ -17,7 +17,6 @@
 5-c3.bigdata.ctc.neo.xiaomi.com
 7345023508.fxm9485766783.com
 7345023508.fxmconnect.com
-75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net
 924792.r.msn.com
 a-ring-fallback.msedge.net
 a-ring.msedge.net
@@ -86,7 +85,6 @@ aax-eu-rtb.amazon-adsystem.com
 aax-eu-test1.amazon-adsystem.com
 aax-eu.amazon-adsystem.com
 aax-events-cell01-cf.ap-southeast.3px.axp.amazon-adsystem.com
-aax-events-cell01-cf.ap-southeast.aps.axp.amazon-adsystem.com
 aax-events-cell01-cf.eu-central.3px.axp.amazon-adsystem.com
 aax-events-cell01-cf.eu-west.aps.axp.amazon-adsystem.com
 aax-events-cell01-cf.us-east.3px.axp.amazon-adsystem.com
@@ -668,7 +666,6 @@ api.ad.xiaomi.com
 api.ads.beta.roku.com
 api.ads.roku.com
 api.ads.xiaomi.com
-api.adts.lgtvcommon.com
 api.applicationinsights.azure.com
 api.aurogon.intl.miui.com
 api.bbs.miui.com
@@ -755,6 +752,7 @@ appstore.ptmi.gitv.tv
 aps.amazon-adsystem.com
 aps.axp.amazon-adsystem.com
 apse.rtb.axp.amazon-adsystem.com
+apts-ue1-pcms.iad.apple.com
 apu.samsungelectronics.com
 aq.nextlgsdp.com
 aqvqsekdpw89.alphonso.tv
@@ -832,10 +830,8 @@ assoc-msdk-cn.amazon-adsystem.com
 assoc-msdk-eu.amazon-adsystem.com
 assoc-msdk-us.amazon-adsystem.com
 at-ad-lgsmartad-com.aws-prd.net
-at-gamma-us-east.amazon-adsystem.com
 at-info-lgsmartad-com.aws-prd.net
 at-rdx2-lgtvsdp-com.aws-prd.net
-at-us-east.amazon-adsystem.com
 at.ad.lgsmartad.com
 at.info.lgsmartad.com
 at.lgsmartad.com
@@ -1191,7 +1187,6 @@ bz.ad.lgsmartad.com
 bz.info.lgsmartad.com
 bz.lgsmartad.com
 bz.nextlgsdp.com
-bz.rdx2.lgtvsdp.com
 bzgjx81.alphonso.tv
 bzyzph9.alphonso.tv
 c-5uwzmx78pmca09x24aiux2euavx2ekwu.g00.msn.com
@@ -1475,7 +1470,6 @@ cell8011.fra.spp.event-eu.ads.aps.amazon-adsystem.com
 cell8011.fra.stv.bid-eu.ads.aps.amazon-adsystem.com
 cell8011.fra.stv.event-eu.ads.aps.amazon-adsystem.com
 cell8011.fra.web.bid-eu.ads.aps.amazon-adsystem.com
-cell8011.fra.web.event-eu.ads.aps.amazon-adsystem.com
 cell8012.fra.mobile.bid-eu.ads.aps.amazon-adsystem.com
 cell8012.fra.mobile.event-eu.ads.aps.amazon-adsystem.com
 cell8012.fra.web.bid-eu.ads.aps.amazon-adsystem.com
@@ -2122,7 +2116,6 @@ ec.lgsmartad.com
 ec.nextlgsdp.com
 ecbmtltfbu47.alphonso.tv
 ecs.nel.measure.office.net
-ecs.nel.measure.office.net.homeonair.net
 editor.ads.microsoft.com
 editor.ads.trafficmanager.net
 edqsadx4.alphonso.tv
@@ -4074,7 +4067,6 @@ log19-applog-useast1a.tiktokv.com
 log19-applog-useast2a.tiktokv.com
 log19-applog-useast5.us.tiktokv.com
 log19-normal-alisg.tiktokv.com
-log19-normal-alisg.tiktokv.com.www.sterenwifi.com
 log19-normal-no1a.tiktokv.eu
 log19-normal-useast1a.tiktokv.com
 log19-normal-useast2a.tiktokv.com
@@ -4830,7 +4822,6 @@ mx.info.lgsmartad.com
 mx.lgsmartad.com
 mx.nextlgsdp.com
 mx.rdx2.lgtvsdp.com
-mx.rdx2.nextlgsdp.com
 mx.tv.global.mi.com
 mxjtmkhf6.alphonso.tv
 my-ad-lgsmartad-com.aws-prd.net
@@ -5253,6 +5244,7 @@ ph.ad.lgsmartad.com
 ph.info.lgsmartad.com
 ph.lgsmartad.com
 ph.nextlgsdp.com
+ph.rdx2.lgtvsdp.com
 ph.rdx2.nextlgsdp.com
 phonesubmissions.apple.com
 pi.ias.xiaomi.com
@@ -5291,7 +5283,6 @@ pm.nextlgsdp.com
 pmmqf78.alphonso.tv
 pn.nextlgsdp.com
 pokopxf2.alphonso.tv
-polandcentral-0.in.applicationinsights.azure.com
 popup.msn.com
 port.sec.intl.miui.com
 port.sec.miui.com
@@ -5541,7 +5532,6 @@ rs.lgsmartad.com
 rs.nextlgsdp.com
 rskdfp85.alphonso.tv
 rt.applicationinsights.microsoft.com
-rtb-config-canary.samsungads.com
 rtb-config.samsungads.com
 rtb.axp.amazon-adsystem.com
 rtc-logger-i18n.tiktokv.com
@@ -5760,7 +5750,6 @@ sa.info.lgsmartad.com
 sa.lgsmartad.com
 sa.nextlgsdp.com
 sa.rdx2.lgtvsdp.com
-sa.rdx2.nextlgsdp.com
 sa.tv.global.mi.com
 sa.windows.com
 sam.msn.com
@@ -6304,7 +6293,6 @@ te11.acr.roku.com
 teams-events-data.trafficmanager.net
 teams.events.data.microsoft.com
 teams.nel.measure.office.net
-teams.nel.measure.office.net.homeonair.net
 tele.trafficmanager.net
 telecommand.telemetry.microsoft.com
 telecommandsvc.microsoft.com
@@ -7236,6 +7224,8 @@ userdata.dev.sr.roku.com
 userdata.sr.roku.com
 userid.xiaomi.com
 userprofile.push.heytapmobi.com
+usgovarizona-0.in.applicationinsights.azure.us
+usgovtexas-0.in.applicationinsights.azure.us
 usgovvirginia-0.in.applicationinsights.azure.us
 usgovvirginia-1.in.applicationinsights.azure.us
 usgovvirginia-global.in.applicationinsights.azure.us
@@ -7295,7 +7285,6 @@ vaes-na-preprod.amazon-adsystem.com
 vaes-na.amazon-adsystem.com
 vaes.amazon-adsystem.amazon.com
 vaes.amazon-adsystem.com
-valkxt74.alphonso.tv
 vas-hl-x.snssdk.com
 vbpfpbmodz9.alphonso.tv
 vc-ad-lgsmartad-com.aws-prd.net
